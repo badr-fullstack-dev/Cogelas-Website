@@ -27,8 +27,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@700;800&family=Montserrat:wght@200;300;400;500;600;700;900&family=Jost:wght@300;400;500;600;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="refonte.css?v=4">
-  <script src="refonte.js?v=1"></script>
+  <link rel="stylesheet" href="refonte.css?v=6">
+  <script src="refonte.js?v=2"></script>
 </head>
 <body>
 
@@ -76,50 +76,54 @@
 
   <main id="main-content">
 
-    <section class="page-hero" style="background-image: image-set(url('media/Qui%20somme%20nous/image.webp') type('image/webp'), url('media/Qui%20somme%20nous/image.webp'));">
-      <div class="page-hero-overlay"></div>
-      <div class="page-hero-content">
-        <p class="breadcrumb"><a href="index.html">Accueil</a> › Qui sommes-nous</p>
-        <h1>Qui sommes-nous ?</h1>
-        <p>Construction &amp; rénovation en Île-de-France.</p>
-      </div>
-    </section>
-
-    <section class="s qs" aria-label="Histoire et méthode">
+    <section class="qs-hero" aria-labelledby="qs-h1">
       <div class="wrap">
-        <p class="qs-lede reveal">Bâtir avec confiance depuis plus de 25 ans. Une direction qui parle le langage du terrain, de la technique et de l'efficacité.</p>
+        <p class="qs-crumb"><a href="index.html">Accueil</a> › Qui sommes-nous</p>
+        <h1 id="qs-h1">Qui sommes-nous&nbsp;?</h1>
+        <p class="qs-accroche">Bâtir avec confiance depuis plus de 25 ans. Une direction qui parle le langage du terrain, de la technique et de l'efficacité.</p>
+        <p class="qs-sub">Construction &amp; rénovation en Île-de-France.</p>
       </div>
     </section>
 
-    <section class="s qs" aria-labelledby="qs-t1">
-      <div class="wrap qs-pair">
-        <figure class="qs-fig qs-fig--ferraillage reveal">
-          <img src="media/qui-sommes-nous/chantier-ferraillage.jpg" alt="Ouvrier posant du ferraillage sur un chantier" width="650" height="433" loading="lazy" decoding="async">
-          <figcaption><b>01</b> L'entreprise · Île-de-France</figcaption>
-        </figure>
-        <div class="qs-text reveal">
-          <p class="qs-label">№ 01 · L'entreprise</p>
-          <h2 id="qs-t1">Bâtir sur des fondations solides.</h2>
-          <p>COGELAS est née d'une conviction simple : le secteur du bâtiment a besoin de partenaires agiles, capables de relever des défis techniques complexes sans la lourdeur administrative des grands groupes.</p><p>Portée par une direction cumulant plus de 25 ans d'expérience métier, notre entreprise incarne la nouvelle génération d'entrepreneurs engagés. Nous ne sommes pas de simples exécutants — nous sommes des stratèges du chantier, impliqués de la phase d'étude jusqu'à la livraison finale.</p>
+    <nav class="qs-subnav" aria-label="Sections de la page">
+      <div class="wrap">
+        <a href="#entreprise" class="is-active" aria-current="true">Qui sommes-nous</a>
+        <a href="#methode">Notre méthode</a>
+        <a href="#contact">Contact</a>
+      </div>
+    </nav>
+
+    <section class="s qs" id="entreprise" aria-labelledby="qs-t1">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>L'entreprise</span></p><h2 class="st-title" id="qs-t1">Bâtir sur des fondations solides.</h2></div>
+        <div class="qs-pair">
+          <div class="qs-text reveal">
+            <p>COGELAS est née d'une conviction simple : le secteur du bâtiment a besoin de <strong>partenaires agiles</strong>, capables de relever des <strong>défis techniques complexes</strong> sans la lourdeur administrative des grands groupes.</p>
+            <p>Portée par une direction cumulant <strong>plus de 25 ans d'expérience</strong> métier, notre entreprise incarne la <strong>nouvelle génération d'entrepreneurs engagés</strong>. Nous ne sommes pas de simples exécutants — nous sommes des <strong>stratèges du chantier</strong>, impliqués de la phase d'étude jusqu'à la livraison finale.</p>
+          </div>
+          <figure class="qs-fig qs-fig--ferraillage reveal">
+            <img src="media/qui-sommes-nous/chantier-ferraillage.jpg" alt="Ouvrier posant du ferraillage sur un chantier" width="650" height="433" loading="lazy" decoding="async">
+            <figcaption><b>01</b> L'entreprise · Île-de-France</figcaption>
+          </figure>
         </div>
       </div>
     </section>
 
-    <section class="s qs s--tint" aria-labelledby="qs-t2">
-      <div class="wrap qs-pair qs-pair--rev">
-        <div class="qs-text reveal">
-          <p class="qs-label">№ 02 · Méthode</p>
-          <h2 id="qs-t2">Étudier. Maîtriser. Tenir.</h2>
-          <ol class="qs-steps">
-            <li class="reveal"><span class="qs-n">01</span><div><h3>Études en amont</h3><p>Nous analysons les contraintes du site, la faisabilité technique et le cahier des charges pour anticiper chaque interface entre corps d'état.</p></div></li>
-            <li class="reveal"><span class="qs-n">02</span><div><h3>Maîtrise du chantier</h3><p>Coordination quotidienne, contrôle qualité à chaque phase, pilotage budgétaire serré. Vous gardez la visibilité, nous portons l'exécution.</p></div></li>
-            <li class="reveal"><span class="qs-n">03</span><div><h3>Engagement délais</h3><p>Un planning tenu n'est pas une promesse, c'est une discipline. Réunions hebdomadaires, alertes proactives, livraison conforme.</p></div></li>
-          </ol>
-        </div>
-        <figure class="qs-fig reveal">
-          <img src="media/Qui%20somme%20nous/image%202.png" alt="Pelle mécanique Volvo en intervention sur un chantier de terrassement Cogelas" loading="lazy" decoding="async">
-          <figcaption><b>02</b> Méthode · 3 disciplines · Tenue de planning</figcaption>
-        </figure>
+    <section class="s qs s--tint" id="methode" aria-labelledby="qs-t2">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>Méthode</span></p><h2 class="st-title" id="qs-t2">Étudier. Maîtriser. Tenir.</h2></div>
+        <ol class="qs-steps">
+            <li class="reveal"><span class="qs-n">01</span><h3>Études en amont</h3><p>Nous analysons les contraintes du site, la faisabilité technique et le cahier des charges pour anticiper chaque interface entre corps d'état.</p></li>
+            <li class="reveal"><span class="qs-n">02</span><h3>Maîtrise du chantier</h3><p>Coordination quotidienne, contrôle qualité à chaque phase, pilotage budgétaire serré. Vous gardez la visibilité, nous portons l'exécution.</p></li>
+            <li class="reveal"><span class="qs-n">03</span><h3>Engagement délais</h3><p>Un planning tenu n'est pas une promesse, c'est une discipline. Réunions hebdomadaires, alertes proactives, livraison conforme.</p></li>
+        </ol>
+        <p class="qs-note reveal"><b>02</b> Méthode · 3 disciplines · Tenue de planning</p>
+      </div>
+    </section>
+
+    <section class="qs-band" aria-label="Nos mots d'ordre">
+      <div class="wrap">
+        <p class="reveal">Confiance</p><p class="reveal">Terrain</p><p class="reveal">Efficacité</p>
       </div>
     </section>
 
