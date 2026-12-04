@@ -40,22 +40,3 @@
     }
   });
 })();
-
-/* Sous-navigation par ancres : lien actif au défilement (IntersectionObserver, aucun écouteur de scroll) */
-(function () {
-  document.addEventListener('DOMContentLoaded', function () {
-    var links = Array.prototype.slice.call(document.querySelectorAll('.qs-subnav a[href^="#"]'));
-    if (!links.length || !('IntersectionObserver' in window)) return;
-    var map = {};
-    links.forEach(function (a) { var el = document.querySelector(a.getAttribute('href')); if (el) map[a.getAttribute('href')] = { a: a, el: el }; });
-    var io = new IntersectionObserver(function (entries) {
-      entries.forEach(function (e) {
-        if (!e.isIntersecting) return;
-        links.forEach(function (l) { l.classList.remove('is-active'); l.removeAttribute('aria-current'); });
-        var item = map['#' + e.target.id];
-        if (item) { item.a.classList.add('is-active'); item.a.setAttribute('aria-current', 'true'); }
-      });
-    }, { rootMargin: '-35% 0px -60% 0px' });
-    Object.keys(map).forEach(function (k) { io.observe(map[k].el); });
-  });
-})();

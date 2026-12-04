@@ -27,8 +27,8 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@700;800&family=Montserrat:wght@200;300;400;500;600;700;900&family=Jost:wght@300;400;500;600;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="refonte.css?v=6">
-  <script src="refonte.js?v=2"></script>
+  <link rel="stylesheet" href="refonte.css?v=7">
+  <script src="refonte.js?v=3"></script>
 </head>
 <body>
 
@@ -77,21 +77,13 @@
   <main id="main-content">
 
     <section class="qs-hero" aria-labelledby="qs-h1">
+      <img class="qs-hero-bg" src="media/Qui%20somme%20nous/image.webp" alt="" width="1280" height="720" loading="eager" fetchpriority="high" decoding="async">
       <div class="wrap">
         <p class="qs-crumb"><a href="index.html">Accueil</a> › Qui sommes-nous</p>
         <h1 id="qs-h1">Qui sommes-nous&nbsp;?</h1>
-        <p class="qs-accroche">Bâtir avec confiance depuis plus de 25 ans. Une direction qui parle le langage du terrain, de la technique et de l'efficacité.</p>
-        <p class="qs-sub">Construction &amp; rénovation en Île-de-France.</p>
+        <p class="qs-accroche">Bâtir avec confiance depuis plus de 25 ans.</p>
       </div>
     </section>
-
-    <nav class="qs-subnav" aria-label="Sections de la page">
-      <div class="wrap">
-        <a href="#entreprise" class="is-active" aria-current="true">Qui sommes-nous</a>
-        <a href="#methode">Notre méthode</a>
-        <a href="#contact">Contact</a>
-      </div>
-    </nav>
 
     <section class="s qs" id="entreprise" aria-labelledby="qs-t1">
       <div class="wrap">
@@ -121,9 +113,14 @@
       </div>
     </section>
 
-    <section class="qs-band" aria-label="Nos mots d'ordre">
+    <section class="s qs" id="engagements" aria-labelledby="qs-t3">
       <div class="wrap">
-        <p class="reveal">Confiance</p><p class="reveal">Terrain</p><p class="reveal">Efficacité</p>
+        <div class="st reveal"><p class="st-label"><span>Nos valeurs</span></p><h2 class="st-title" id="qs-t3">Nos engagements</h2></div>
+        <ul class="qs-cards">
+          <li class="qs-card reveal"><svg class="qs-ico" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="#001017" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="24" cy="19" r="11"/><path d="M24 12.5l2.1 4.3 4.7.7-3.4 3.3.8 4.7-4.2-2.2-4.2 2.2.8-4.7-3.4-3.3 4.7-.7z"/><path d="M17.5 28.5L14 42l10-5 10 5-3.5-13.5"/></svg><h3>Qualité</h3><p>Études en amont, suivi de chantier et réception des travaux avec le client. Contrôle avant livraison.</p></li>
+          <li class="qs-card reveal"><svg class="qs-ico" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="#001017" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M8 32a16 16 0 0 1 32 0z"/><path d="M6 32h36v4a2 2 0 0 1-2 2H8a2 2 0 0 1-2-2z"/><path d="M24 16v16M17 19.5v12.5M31 19.5v12.5"/></svg><h3>Sécurité</h3><p>Chantier organisé, accès balisés, équipements de protection obligatoires et coordination avec les autres intervenants.</p></li>
+          <li class="qs-card reveal"><svg class="qs-ico" viewBox="0 0 48 48" width="48" height="48" fill="none" stroke="#001017" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 38C8 22 18 10 38 9c1 20-8 30-24 29"/><path d="M10 38c6-10 12-16 20-20"/></svg><h3>Environnement</h3><p>Tri et évacuation des déchets et gravats par des filières agréées, gestion des terres et limitation des nuisances de chantier.</p></li>
+        </ul>
       </div>
     </section>
 
