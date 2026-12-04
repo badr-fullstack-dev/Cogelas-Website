@@ -49,13 +49,14 @@
   </script>
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
   <link
-    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@700;800&family=Montserrat:wght@200;300;400;500;600;700;900&family=Oswald:wght@700&display=swap"
+    href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@700;800&family=Montserrat:wght@200;300;400;500;600;700;900&family=Jost:wght@300;400;500;600;700&family=Open+Sans:wght@400;700&display=swap"
     rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="refonte.css?v=1">
+  <script src="refonte.js?v=1"></script>
 </head>
-
 <body>
-  <a href="#main-content" class="skip-link">Aller au contenu principal</a>
+    <a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
   <!-- ========== HEADER ========== -->
   <header class="header transparent" id="header">
@@ -99,6 +100,7 @@
     <a href="contact.html" style="color: var(--accent);">J'ai un projet !</a>
   </nav>
 
+
   <main id="main-content">
 
     <!-- ========== HERO ========== -->
@@ -130,9 +132,9 @@
             </svg>
           </a>
           <a href="realisations.html" class="cta-tile cta-tile--realisations reveal reveal-delay-2">
-            <span class="cta-tile-label">Realisations</span>
-            <h3 class="cta-tile-title">Decouvrez nos projets</h3>
-            <p class="cta-tile-desc">Construction neuve et rehabilitation.</p>
+            <span class="cta-tile-label">Réalisations</span>
+            <h3 class="cta-tile-title">Découvrez nos projets</h3>
+            <p class="cta-tile-desc">Construction neuve et réhabilitation.</p>
             <svg class="cta-tile-arrow" xmlns="http://www.w3.org/2000/svg" width="28" height="22" viewBox="0 0 41 33"
               aria-hidden="true">
               <polygon fill="#D9000D"
@@ -144,7 +146,7 @@
       </div>
     </section>
 
-    <!-- ========== ABOUT INTRO ========== -->
+<!-- ========== ABOUT INTRO ========== -->
     <section class="content-section content-section--centered reveal" aria-labelledby="about-title">
       <div class="content-section-text">
         <h2 id="about-title">À propos de nous</h2>
@@ -160,256 +162,159 @@
       </div>
     </section>
 
-    <!-- ========== PLANCHERS TECHNIQUES HIGHLIGHT ========== -->
-    <section class="planchers-highlight">
-      <div class="planchers-highlight-inner">
-        <div class="planchers-highlight-img reveal">
-          <img src="media/plancher-surelve/plancher-sureleve-1200.webp"
-            srcset="media/plancher-surelve/plancher-sureleve-800.webp 800w, media/plancher-surelve/plancher-sureleve-1200.webp 1200w, media/plancher-surelve/plancher-sureleve-1600.webp 1600w"
-            sizes="(max-width: 768px) 100vw, 50vw" width="1200" height="750" loading="lazy"
-            alt="Plancher technique surélevé installé par Cogelas">
+    <!-- PLANCHERS -->
+    <section class="s" id="planchers" aria-labelledby="pl-title">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>Expertise</span></p><h2 class="st-title" id="pl-title">Maîtrisez vos réseaux avec nos planchers techniques surélevés</h2></div>
+        <div class="pl-grid">
+          <div class="pl-text reveal">
+            <p class="pl-sub">Une gestion invisible et accessible de tous vos réseaux&nbsp;: électriques, informatiques, fluides.</p>
+            <p>Optimisez la modularité de vos espaces de travail grâce à notre expertise en pose de planchers techniques. Cette solution permet une gestion invisible et accessible de tous vos réseaux (électriques, informatiques, fluides), offrant une flexibilité totale à vos <strong class="hl-red">plateaux de bureaux</strong>, <strong class="hl-red">hôpitaux</strong> ou <strong class="hl-red">data center</strong>.</p>
+          <p>Nos équipes assurent une installation de haute précision, garantissant une stabilité parfaite, une performance acoustique accrue et une résistance adaptée à vos charges d'exploitation. Que ce soit pour du neuf ou de la rénovation, nous posons les solutions les plus performantes du marché pour soutenir l'évolution technologique de vos bâtiments.</p>
+          </div>
+          <figure class="pl-photo reveal" data-pl-photo>
+            <div class="pl-frame">
+              <div class="pl-zoom">
+                <img src="media/plancher-surelve/plancher-schema-1200.webp" srcset="media/plancher-surelve/plancher-schema-800.webp 800w, media/plancher-surelve/plancher-schema-1200.webp 1200w, media/plancher-surelve/plancher-schema-1360.webp 1360w" sizes="(min-width:1001px) 600px, 100vw" alt="Vue en coupe d\'un plancher technique surélevé dans un espace de bureaux : réseaux et conduits logés dans le vide technique, flux d\'air chaud et froid" width="1360" height="750" loading="lazy" decoding="async">
+              </div>
+            </div>
+          </figure>
         </div>
-        <div class="planchers-highlight-text reveal reveal-delay-2">
-          <h2>Maîtrisez vos réseaux avec nos planchers techniques surélevés</h2>
-          <p>Optimisez la modularité de vos espaces de travail grâce à notre expertise en pose de planchers techniques.
-            Cette solution permet une gestion invisible et accessible de tous vos réseaux (électriques, informatiques,
-            fluides), offrant une flexibilité totale à vos <strong class="hl-red">plateaux de bureaux</strong>, <strong
-              class="hl-red">hôpitaux</strong> ou <strong class="hl-red">data center</strong>.</p>
-          <p>Nos équipes assurent une installation de haute précision, garantissant une stabilité parfaite, une
-            performance acoustique accrue et une résistance adaptée à vos charges d'exploitation. Que ce soit pour du
-            neuf ou de la rénovation, nous posons les solutions les plus performantes du marché pour soutenir
-            l'évolution technologique de vos bâtiments.</p>
-          <a href="planchers-techniques.html" class="arrow-link">
-            <span>Découvrir planchers techniques surélevés</span>
-            <svg class="svg-arrow" xmlns="http://www.w3.org/2000/svg" width="28" height="22" viewBox="0 0 41 33">
-              <polygon fill="#D9000D"
-                points="32.255 24.945 29.115 21.747 18.491 32.412 18.491 0 14.019 0 14.019 32.412 3.395 21.747 .255 24.945 16.256 41"
-                transform="rotate(-90 16.5 16.5)" />
-            </svg>
+            <div class="pl-cta">
+              <a class="btn-out" href="planchers-techniques.html">Découvrir nos planchers techniques<svg class="btn-arrow" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#D9000D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 8h19M14 2l6 6-6 6"/></svg></a>
+              <a class="btn-out" href="contact.html">Demander une étude<svg class="btn-arrow" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#D9000D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 8h19M14 2l6 6-6 6"/></svg></a>
+            </div>
+        <h3 class="sub-t reveal">Dalles en sulfate de calcium : 3 repères</h3>
+        <ul class="pl-marks">
+          <li class="reveal"><img src="media/plancher-surelve/feu.png" alt="" width="64" height="64" loading="lazy"><h4>Excellente résistance au feu</h4><p>Classification A1 selon les normes européennes : substance non combustible, elle ne favorise pas la propagation du feu.</p></li>
+          <li class="reveal reveal-delay-2"><img src="media/plancher-surelve/eau.png" alt="" width="64" height="64" loading="lazy"><h4>Robustesse face à l'humidité</h4><p>Sans gonflement ni déformation dans le temps, y compris en data center et en espace médical.</p></li>
+          <li class="reveal reveal-delay-3"><img src="media/plancher-surelve/son.png" alt="" width="64" height="64" loading="lazy"><h4>Performance acoustique élevée</h4><p>Jusqu'à 66 dB de réduction des bruits d'impact et 45 dB d'isolation aérienne.</p></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- RÉALISATIONS -->
+    <section class="s s--refs" id="refs" aria-labelledby="refs-title">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>Références</span></p><h2 class="st-title" id="refs-title">Nos réalisations</h2></div>
+        <div class="refs6 refs6--four">
+          <a class="tile tile--compact reveal" href="chevilly-la-rue.html">
+            <div class="bg" style="background-image:url('media/chevily%20la%20rue/2.jpg')" role="img" aria-label="Logements collectifs — Chevilly-la-Rue"></div>
+            <div class="cap"><h3>Logements collectifs — Construction de 130 logements, gros œuvre et second œuvre</h3><p>Construction neuve</p></div>
+          </a>
+          <a class="tile tile--compact reveal" href="realisations.html">
+            <div class="bg" style="background-image:url('media/crematorium-thionville/card.webp')" role="img" aria-label="Crématorium — Thionville"></div>
+            <div class="cap"><h3>Crématorium — Voirie et Réseaux Divers sur la construction neuve d'un crématorium</h3><p>Construction neuve</p></div>
+          </a>
+          <a class="tile tile--compact reveal" href="realisations.html">
+            <div class="bg" style="background-image:url('media/cermad-pitie-salpetriere/card.webp')" role="img" aria-label="CERMAD Pitié-Salpêtrière — Paris 13e"></div>
+            <div class="cap"><h3>CERMAD Pitié-Salpêtrière — Voirie et Réseaux Divers sur l'extension de l'hôpital (AP-HP)</h3><p>Extension</p></div>
+          </a>
+          <a class="tile tile--compact reveal" href="realisations.html">
+            <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763728672/6752362/800/capture_d_ecran_2025-02-17_a_11-20-16.png')" role="img" aria-label="Palais Royal — Sarcelles"></div>
+            <div class="cap"><h3>Palais Royal — Travaux réalisés pour la construction d'une salle de mariage</h3><p>Construction neuve</p></div>
           </a>
         </div>
+        <p class="all reveal"><a class="btn-out" href="realisations.html">Voir toutes nos réalisations<svg class="btn-arrow" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#D9000D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 8h19M14 2l6 6-6 6"/></svg></a></p>
       </div>
     </section>
 
-    <!-- ========== PROJECTS ========== -->
-    <section class="projects" id="projects">
-      <div class="container">
-        <div class="section-header section-header--centered">
-          <h2>PROJETS EN COURS</h2>
-          <a href="realisations.html">Tous nos projets</a>
-        </div>
-        <div class="projects-grid">
-          <article class="project-card reveal">
-            <div class="project-card-img">
-              <img
-                src="https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1744033468/5604325/800/capture_d_ecran_2025-02-17_a_11-20-16.webp"
-                alt="Pandion Rise — Düsseldorf">
-            </div>
-            <div class="project-card-body">
-              <div class="project-card-meta">
-                <h4>Planchers techniques</h4>
-                <span>Düsseldorf</span>
-              </div>
-              <h3>Pandion Rise — 32 000 m² planchers techniques surélevés</h3>
-              <p class="cta-text">Voir le projet</p>
-            </div>
-          </article>
-          <article class="project-card reveal reveal-delay-2">
-            <div class="project-card-img">
-              <img
-                src="https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763393415/5604326/800/capture_d_ecran_2025-02-17_a_11-20-16.png"
-                alt="Centre Béréchit — Sarcelles">
-            </div>
-            <div class="project-card-body">
-              <div class="project-card-meta">
-                <h4>Construction neuve</h4>
-                <span>Sarcelles</span>
-              </div>
-              <h3>Centre Béréchit — Construction d'un centre socio-culturel</h3>
-              <p class="cta-text">Voir le projet</p>
-            </div>
-          </article>
-          <article class="project-card reveal reveal-delay-3">
-            <div class="project-card-img">
-              <img
-                src="https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763728672/6752362/800/capture_d_ecran_2025-02-17_a_11-20-16.png"
-                alt="Palais Royal — Sarcelles">
-            </div>
-            <div class="project-card-body">
-              <div class="project-card-meta">
-                <h4>Construction neuve</h4>
-                <span>Sarcelles</span>
-              </div>
-              <h3>Palais Royal — Travaux réalisés pour la construction d'une salle de mariage</h3>
-              <p class="cta-text">Voir le projet</p>
-            </div>
-          </article>
-          <article class="project-card project-card-link reveal reveal-delay-4">
-            <div class="project-card-img">
-              <img
-                src="https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763728693/6741034/800/capture_d_ecran_2025-02-17_a_11-20-16.png"
-                alt="Logements collectifs — Chevilly-la-Rue">
-            </div>
-            <div class="project-card-body">
-              <div class="project-card-meta">
-                <h4>Construction neuve</h4>
-                <span>Chevilly-la-Rue</span>
-              </div>
-              <h3><a href="chevilly-la-rue.html" class="project-card-title-link">Logements collectifs — Construction de
-                  130 logements, gros œuvre et second œuvre</a></h3>
-              <p class="cta-text" aria-hidden="true">Voir le projet</p>
-            </div>
-          </article>
-        </div>
+    <!-- EXPERTISES -->
+    <section class="s s--tint" id="expertises" aria-labelledby="exp-title">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>Nos savoir-faire</span></p><h2 class="st-title" id="exp-title">Nos expertises</h2></div>
+        <ul class="cards cards--3">
+          <li><article class="card reveal"><a class="card-img" href="maconnerie.html" tabindex="-1" aria-hidden="true"><img src="media/macconerie&amp;gros-oeuvre/Maconnerie%20Gros%20Oeuvre%202.avif" alt="" loading="lazy"></a>
+            <div class="card-body"><h3>Gros œuvre</h3><p>Le lot fondateur de tout projet de construction : il conditionne la solidité, la stabilité et la longévité de l'ensemble de l'ouvrage.</p><a class="btn-out" href="maconnerie.html">Découvrir<svg class="btn-arrow" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#D9000D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 8h19M14 2l6 6-6 6"/></svg></a></div></article></li>
+          <li><article class="card reveal"><a class="card-img" href="terrassement.html" tabindex="-1" aria-hidden="true"><img src="media/terassement&amp;assainissement/assainissement.jpg" alt="" loading="lazy"></a>
+            <div class="card-body"><h3>Terrassement et VRD</h3><p>Préparation des sols, fouilles et mouvements de terre, puis pose de réseaux d'eaux usées et d'eaux pluviales et raccordement aux réseaux publics.</p><a class="btn-out" href="terrassement.html">Découvrir<svg class="btn-arrow" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#D9000D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 8h19M14 2l6 6-6 6"/></svg></a></div></article></li>
+          <li><article class="card reveal"><a class="card-img" href="planchers-techniques.html" tabindex="-1" aria-hidden="true"><img src="media/plancher-surelve/plancher-realiste.jpg" alt="" loading="lazy"></a>
+            <div class="card-body"><h3>Planchers techniques surélevés</h3><p>Performance acoustique supérieure, résistance maximale au feu et modularité qui soutient l'évolution technologique des bâtiments.</p><a class="btn-out" href="planchers-techniques.html">Découvrir<svg class="btn-arrow" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#D9000D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 8h19M14 2l6 6-6 6"/></svg></a></div></article></li>
+          <li><article class="card reveal"><a class="card-img" href="revetement-de-sol.html" tabindex="-1" aria-hidden="true"><img src="media/revetement%20du%20sol/parquet.jpg" alt="" loading="lazy"></a>
+            <div class="card-body"><h3>Revêtements de sol</h3><p>Carrelage, parquet, vinyle et moquette : nous posons tous les revêtements, pour la maison comme pour les espaces professionnels.</p><a class="btn-out" href="revetement-de-sol.html">Découvrir<svg class="btn-arrow" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#D9000D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 8h19M14 2l6 6-6 6"/></svg></a></div></article></li>
+          <li><article class="card reveal"><a class="card-img" href="isolation-thermique.html" tabindex="-1" aria-hidden="true"><img src="media/isolation%20thermique/ITE.webp" alt="" loading="lazy"></a>
+            <div class="card-body"><h3>Isolation thermique par l'extérieur (ITE)</h3><p>Une enveloppe continue, collée et chevillée sur la façade existante, qui supprime les ponts thermiques et réduit les déperditions de chaleur.</p><a class="btn-out" href="isolation-thermique.html">Découvrir<svg class="btn-arrow" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#D9000D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 8h19M14 2l6 6-6 6"/></svg></a></div></article></li>
+        </ul>
       </div>
     </section>
 
-    <!-- ========== PARTNERS ========== -->
-    <section class="partners" aria-labelledby="partners-title">
-      <div class="container">
-        <h2 id="partners-title" class="partners-title">Ils nous font confiance</h2>
-        <div class="partners-viewport">
-          <ul class="partners-track" role="list">
-            <li class="partner-logo"><img src="media/partners/anah.svg" alt="ANAH"
-                loading="lazy"></li>
-            <li class="partner-logo"><img src="media/partners/3f-groupe.svg"
-                alt="3F Groupe Action Logement" loading="lazy"></li>
-            <li class="partner-logo"><img src="media/partners/consistoire-paris.webp"
-                alt="Consistoire de Paris Ile-de-France" loading="lazy"></li>
-            <li class="partner-logo"><img src="media/partners/region-hauts-de-france.svg"
-                alt="Region Hauts-de-France" loading="lazy"></li>
-            <li class="partner-logo"><img src="media/partners/saur.webp" alt="Saur"
-                loading="lazy"></li>
-            <li class="partner-logo"><img src="media/partners/ville-arras.webp"
-                alt="Ville d'Arras" loading="lazy"></li>
-            <li class="partner-logo"><img src="media/partners/ville-sarcelles.webp"
-                alt="Ville de Sarcelles" loading="lazy"></li>
-            <li class="partner-logo"><img src="media/partners/ville-de-paris.svg"
-                alt="Ville de Paris" loading="lazy"></li>
-            <li class="partner-logo" aria-hidden="true"><img src="media/partners/anah.svg"
-                alt="" loading="lazy"></li>
-            <li class="partner-logo" aria-hidden="true"><img
-                src="media/partners/3f-groupe.svg" alt="" loading="lazy"></li>
-            <li class="partner-logo" aria-hidden="true"><img
-                src="media/partners/consistoire-paris.webp" alt="" loading="lazy"></li>
-            <li class="partner-logo" aria-hidden="true"><img
-                src="media/partners/region-hauts-de-france.svg" alt="" loading="lazy"></li>
-            <li class="partner-logo" aria-hidden="true"><img src="media/partners/saur.webp"
-                alt="" loading="lazy"></li>
-            <li class="partner-logo" aria-hidden="true"><img
-                src="media/partners/ville-arras.webp" alt="" loading="lazy"></li>
-            <li class="partner-logo" aria-hidden="true"><img
-                src="media/partners/ville-sarcelles.webp" alt="" loading="lazy"></li>
-            <li class="partner-logo" aria-hidden="true"><img
-                src="media/partners/ville-de-paris.svg" alt="" loading="lazy"></li>
-          </ul>
-        </div>
+    <!-- POUR QUI -->
+    <section class="s" id="clients" aria-labelledby="cl-title">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>Nos clients et donneurs d'ordre</span></p><h2 class="st-title" id="cl-title">Pour qui travaillons-nous ?</h2></div>
+        <ul class="cc-grid">
+          <li class="cc reveal"><svg class="cc-ico" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="24" cy="24" r="5"/><rect x="5" y="5" width="9" height="9"/><rect x="34" y="5" width="9" height="9"/><rect x="19.5" y="35" width="9" height="9"/><path d="M13 13l7 7M35 13l-7 7M24 29v6"/></svg><h3>Entreprise générale</h3><p>Une interlocution unique et une cohérence entre tous les lots d'une opération.</p></li>
+          <li class="cc reveal"><svg class="cc-ico" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="12" y="5" width="24" height="38"/><path d="M18 12h4M26 12h4M18 20h4M26 20h4M18 28h4M26 28h4"/><rect x="21" y="35" width="6" height="8"/></svg><h3>Promoteurs immobiliers</h3><p>Des programmes neufs et des réhabilitations menés avec rigueur, de la structure aux finitions.</p></li>
+          <li class="cc reveal"><svg class="cc-ico" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 18L24 6l19 12z"/><path d="M11 22v14M19 22v14M29 22v14M37 22v14M5 40h38M8 36h32"/></svg><h3>Bâtiments ERP</h3><p>Des chantiers destinés à accueillir du public, conduits avec le soin qu'exigent ces bâtiments.</p></li>
+          <li class="cc reveal"><svg class="cc-ico" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 21L24 8l19 13v22H5z"/><rect x="15" y="26" width="18" height="17"/><path d="M15 31h18M15 36h18"/></svg><h3>Entrepôts d'entreprises</h3><p>Des bâtiments d'activité et de stockage réalisés selon les besoins de l'exploitation.</p></li>
+          <li class="cc reveal"><svg class="cc-ico" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect x="8" y="25" width="32" height="18"/><rect x="19" y="11" width="10" height="14"/><circle cx="24" cy="17" r="2.5"/><path d="M24 11V4M24 4h6v3h-6M21 43v-8h6v8M13 31h3M32 31h3"/></svg><h3>Établissements publics</h3><p>Équipements et bâtiments publics, de la préparation du site à la livraison.</p></li>
+          <li class="cc reveal"><svg class="cc-ico" width="48" height="48" viewBox="0 0 48 48" fill="none" stroke="#000" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 19L10 7h28l4 12z"/><path d="M6 19q3.5 5 7 0 3.5 5 7 0 3.5 5 7 0 3.5 5 7 0 3.5 5 7 0"/><path d="M9 24v19h30V24"/><rect x="19" y="30" width="10" height="13"/></svg><h3>Espaces commerciaux</h3><p>Aménagements et finitions de locaux commerciaux, au service de votre activité.</p></li>
+        </ul>
       </div>
     </section>
 
-    <!-- ========== DOMAINES D'ACTIVITE ========== -->
-    <section class="domaines" id="domaines">
-      <div class="container">
-        <div class="domaines-header reveal">
-          <h2>Nos domaines d'activité </h2>
-          <p>Construction &amp; Rehabilitation</p>
-        </div>
-        <div class="domaines-grid">
+    <!-- PARTENAIRES -->
+    <section class="s s--flush" id="partners" aria-label="Partenaires">
+      <div class="wrap"><div class="st reveal"><p class="st-label"><span>Nos partenaires</span></p><h2 class="st-title">Ils nous font confiance</h2></div></div>
+      <div class="marquee">
+        <ul class="marquee-track"><li><img src="media/partners/3F%20Groupe.jpg" alt="3F Groupe" style="--s:0.806;--tx:-0.11%;--ty:-0.46%" loading="lazy"></li><li><img src="media/partners/ANAH.png" alt="ANAH" style="--s:1.517;--tx:-0.16%;--ty:-0.35%" loading="lazy"></li><li><img src="media/partners/Centre%20bethel.png" alt="Centre Béthel" style="--s:0.934;--tx:5.25%;--ty:-0.00%" loading="lazy"></li><li><img src="media/partners/Consistoire%20Paris.jpg" alt="Consistoire de Paris" style="--s:0.805;--tx:-0.17%;--ty:-0.36%" loading="lazy"></li><li><img src="media/partners/Fayolle.png" alt="Fayolle" style="--s:1.043;--tx:-0.12%;--ty:-0.00%" loading="lazy"></li><li><img src="media/partners/Region%20haut%20de%20france.jpg" alt="Région Hauts-de-France" style="--s:0.989;--tx:-0.07%;--ty:-0.45%" loading="lazy"></li><li><img src="media/partners/Ville%20Arras%20%282%29.png" alt="Ville d'Arras" style="--s:0.838;--tx:-0.00%;--ty:0.29%" loading="lazy"></li><li><img src="media/partners/Ville%20Arras.jpg" alt="Ville d'Arras" style="--s:0.835;--tx:0.69%;--ty:0.12%" loading="lazy"></li><li><img src="media/partners/Ville%20Sarcelles.png" alt="Ville de Sarcelles" style="--s:1.938;--tx:2.57%;--ty:-1.00%" loading="lazy"></li><li><img src="media/partners/actioncoeurdeville.jpeg" alt="Action Cœur de Ville" style="--s:0.829;--tx:-0.11%;--ty:-0.24%" loading="lazy"></li><li><img src="media/partners/emerige.png" alt="Emerige" style="--s:0.844;--tx:-0.10%;--ty:-0.22%" loading="lazy"></li><li><img src="media/partners/saur.png" alt="Saur" style="--s:0.832;--tx:-0.00%;--ty:-0.08%" loading="lazy"></li></ul>
+        <ul class="marquee-track" aria-hidden="true"><li><img src="media/partners/3F%20Groupe.jpg" alt="" style="--s:0.806;--tx:-0.11%;--ty:-0.46%" loading="lazy"></li><li><img src="media/partners/ANAH.png" alt="" style="--s:1.517;--tx:-0.16%;--ty:-0.35%" loading="lazy"></li><li><img src="media/partners/Centre%20bethel.png" alt="" style="--s:0.934;--tx:5.25%;--ty:-0.00%" loading="lazy"></li><li><img src="media/partners/Consistoire%20Paris.jpg" alt="" style="--s:0.805;--tx:-0.17%;--ty:-0.36%" loading="lazy"></li><li><img src="media/partners/Fayolle.png" alt="" style="--s:1.043;--tx:-0.12%;--ty:-0.00%" loading="lazy"></li><li><img src="media/partners/Region%20haut%20de%20france.jpg" alt="" style="--s:0.989;--tx:-0.07%;--ty:-0.45%" loading="lazy"></li><li><img src="media/partners/Ville%20Arras%20%282%29.png" alt="" style="--s:0.838;--tx:-0.00%;--ty:0.29%" loading="lazy"></li><li><img src="media/partners/Ville%20Arras.jpg" alt="" style="--s:0.835;--tx:0.69%;--ty:0.12%" loading="lazy"></li><li><img src="media/partners/Ville%20Sarcelles.png" alt="" style="--s:1.938;--tx:2.57%;--ty:-1.00%" loading="lazy"></li><li><img src="media/partners/actioncoeurdeville.jpeg" alt="" style="--s:0.829;--tx:-0.11%;--ty:-0.24%" loading="lazy"></li><li><img src="media/partners/emerige.png" alt="" style="--s:0.844;--tx:-0.10%;--ty:-0.22%" loading="lazy"></li><li><img src="media/partners/saur.png" alt="" style="--s:0.832;--tx:-0.00%;--ty:-0.08%" loading="lazy"></li></ul>
+      </div>
+    </section>
 
-          <div class="domaine-item reveal reveal-delay-1">
-            <img
-              src="https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1744033382/5811648/400/image-demo.png"
-              alt="Maisons individuelles" class="domaine-icon">
-            <h3>Maisons individuelles</h3>
-          </div>
-
-          <div class="domaine-item reveal reveal-delay-2">
-            <img
-              src="https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1744033405/5704135/400/image-demo.png"
-              alt="Batiments ERP" class="domaine-icon">
-            <h3>Batiments ERP</h3>
-          </div>
-
-          <div class="domaine-item reveal reveal-delay-3">
-            <img
-              src="https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1744033415/5811647/400/image-demo.png"
-              alt="Entrepots d'entreprises" class="domaine-icon">
-            <h3>Entrepots d'entreprises</h3>
-          </div>
-
-          <div class="domaine-item reveal reveal-delay-4">
-            <img
-              src="https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1744033421/5811632/400/image-demo.png"
-              alt="Etablissements publics" class="domaine-icon">
-            <h3>Etablissements publics</h3>
-          </div>
-
-          <div class="domaine-item reveal reveal-delay-5">
-            <img
-              src="https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1744033427/5811649/400/image-demo.png"
-              alt="Espaces commerciaux" class="domaine-icon">
-            <h3>Espaces commerciaux</h3>
-          </div>
-
+    <!-- CTA -->
+    <section class="s s--grey cta" id="cta" aria-labelledby="cta-title">
+      <div class="wrap cta-grid">
+        <h2 class="cta-title" id="cta-title">Un projet ? <span class="nw">Parlons-en.</span></h2>
+        <div class="cta-right">
+          <p class="cta-sub">Décrivez-nous votre chantier : nos équipes étudient votre demande et reviennent vers vous.</p>
+          <div class="cta-btns"><a class="btn" href="contact.html">Demander un devis</a></div>
+          <p class="cta-mail"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
         </div>
       </div>
     </section>
   </main>
 
-  <!-- ========== FOOTER ========== -->
-  <footer class="footer" id="contact">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <a href="index.html" class="logo">
-          <img src="media/logo.png" alt="Cogelas">
-        </a>
-        <p>Pour vous, nous amenageons le meilleur.</p>
-        <a class="rge-badge" href="https://www.qualibat.com/" target="_blank" rel="noopener noreferrer"
-          aria-label="Certifié RGE Qualibat (nouvel onglet)">
-          <img src="media/RGE.webp" alt="Certifié RGE Qualibat — label de fiabilité" width="96" height="96"
-            loading="lazy" decoding="async">
-        </a>
+  <footer class="ft" id="contact">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a href="index.html" class="ft-logo"><img src="media/logo.png" alt="Cogelas"></a>
+        <p>Pour vous, nous aménageons le meilleur.</p>
+        <a class="rge" href="https://www.qualibat.com/" target="_blank" rel="noopener noreferrer" aria-label="Certifié RGE Qualibat (nouvel onglet)"><img src="media/RGE.webp" alt="Certifié RGE Qualibat — label de fiabilité" width="96" height="96" loading="lazy"></a>
       </div>
       <div>
-        <div class="footer-social">
-          <span>Nous suivre</span>
-          <a href="https://www.linkedin.com/company/lagny-construction/" target="_blank" rel="noopener noreferrer"
-            aria-label="LinkedIn (nouvel onglet)">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none"
-              stroke="#D9000D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z" />
-              <rect x="2" y="9" width="4" height="12" />
-              <circle cx="4" cy="4" r="2" />
-            </svg>
-          </a>
-        </div>
-        <div class="footer-details">
-          <div>
-            <p class="detail-label">Adresse</p>
-            <p class="detail-value">17 rue Parmentier,<br>95190 Goussainville</p>
-          </div>
-          <div>
-            <p class="detail-label">Email</p>
-            <p class="detail-value"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
-          </div>
-          <div>
-            <p class="detail-label">Telephone</p>
-            <p class="detail-value"><a href="tel:+33170928129">01 70 92 81 29</a></p>
-          </div>
-        </div>
-        <div class="footer-links">
-          <a href="mentions-legales.html">Mentions legales</a>
-          <a href="politique-de-confidentialite.html">Politique de confidentialite</a>
-        </div>
+        <p class="ft-h">Coordonnées</p>
+        <p class="ft-l">Adresse</p><p class="ft-v">17 rue Parmentier,<br>95190 Goussainville</p>
+        <p class="ft-l">Email</p><p class="ft-v"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
+        <p class="ft-l">Téléphone</p><p class="ft-v"><a href="tel:+33170928129">01 70 92 81 29</a></p>
+      </div>
+      <div>
+        <p class="ft-h">Plan du site</p>
+        <ul class="ft-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+          <li><a href="planchers-techniques.html">Planchers techniques surélevés</a></li>
+          <li><a href="revetement-de-sol.html">Revêtement de sol</a></li>
+          <li><a href="terrassement.html">Terrassement et Assainissement</a></li>
+          <li><a href="maconnerie.html">Maçonnerie / Gros Œuvre</a></li>
+          <li><a href="isolation-thermique.html">Isolation thermique par l'extérieur</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="ft-h">Informations</p>
+        <ul class="ft-list">
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="politique-de-confidentialite.html">Politique de confidentialité</a></li>
+        </ul>
+        <p class="ft-h ft-h--2">Nous suivre</p>
+        <a class="ft-in" href="https://www.linkedin.com/company/lagny-construction/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvel onglet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 Cogelas. Tous droits reserves.</p>
-    </div>
+    <p class="ft-bottom">© 2026 Cogelas. Tous droits réservés.</p>
   </footer>
 
   <script src="script.js"></script>
-
 </body>
-
 </html>
