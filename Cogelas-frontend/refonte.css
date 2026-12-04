@@ -363,24 +363,20 @@ main > section.qs.s--tint { background:var(--tint); }
 .qs-text strong { color:var(--primary); font-weight:700; }
 .qs-fig { margin:0; }
 .qs-fig img { display:block; width:100%; height:auto; border-radius:6px; box-shadow:0 8px 28px rgba(0,16,23,.16); }
-.qs-fig figcaption, .qs-note { margin-top:12px; font-family:var(--f-ui); font-weight:600; font-size:.72rem; letter-spacing:.14em; text-transform:uppercase; color:var(--muted); }
-.qs-fig figcaption b, .qs-note b { color:var(--accent); margin-right:.4em; }
 .qs-fig--ferraillage { max-width:650px; justify-self:end; }
 .qs-fig--ferraillage img { aspect-ratio:650 / 433; }
 /* Méthode : 3 étapes sur une ligne, séparées par un trait fin */
 .qs-steps { list-style:none; margin:0; padding:0; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); }
-.qs-steps li { padding:8px clamp(20px,3vw,40px); border-left:1px solid var(--line); }
-.qs-steps li:first-child { border-left:0; padding-left:0; }
-.qs-steps li:last-child { padding-right:0; }
+.qs-steps li { padding:8px clamp(20px,3vw,40px); text-align:center; }
+.qs-steps li + li { border-left:1px solid var(--line); }
 .qs-n { display:block; margin-bottom:14px; font-family:var(--f-title); font-weight:300; font-size:1.1rem; letter-spacing:.12em; color:var(--accent); }
 .qs-steps h3 { margin:0 0 10px; font-family:var(--f-title); font-weight:500; font-size:1.3rem; line-height:1.25; color:#1d2a31; }
-.qs-steps p { margin:0; font-family:var(--f-body); font-size:15.5px; line-height:1.65; color:#4a5760; }
-.qs-note { text-align:center; margin-top:var(--title-gap); }
+.qs-steps p { margin:0 auto; max-width:34ch; font-family:var(--f-body); font-size:15.5px; line-height:1.65; color:#4a5760; }
 @media (max-width:900px) {
   .qs-pair { grid-template-columns:minmax(0,1fr); }
   .qs-fig--ferraillage { justify-self:start; }
   .qs-steps { grid-template-columns:minmax(0,1fr); }
-  .qs-steps li, .qs-steps li:first-child, .qs-steps li:last-child { padding:22px 0; border-left:0; border-top:1px solid var(--line); }
+  .qs-steps li, .qs-steps li + li { padding:22px 0; border-left:0; border-top:1px solid var(--line); }
   .qs-steps li:first-child { border-top:0; padding-top:0; }
 }
 /* Engagements : 3 cartes alignées */
