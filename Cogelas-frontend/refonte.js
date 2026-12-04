@@ -40,3 +40,26 @@
     }
   });
 })();
+
+/* Réalisations : filtre par expertise (actif uniquement si les tuiles portent data-expertise ; sans JS, tout reste affiché) */
+(function () {
+  document.addEventListener('DOMContentLoaded', function () {
+    var bar = document.querySelector('[data-filters]');
+    var tiles = Array.prototype.slice.call(document.querySelectorAll('.rl-grid .tile'));
+    if (!bar || !tiles.some(function (t) { return t.hasAttribute('data-expertise'); })) return;
+    bar.hidden = false;
+    var status = document.querySelector('[data-filter-status]');
+    var pills = Array.prototype.slice.call(bar.querySelectorAll('[data-filter]'));
+    function apply(key) {
+      var n = 0;
+      tiles.forEach(function (t) {
+        var ok = key === 'all' || (t.getAttribute('data-expertise') || '').split(/\s+/).indexOf(key) > -1;
+        t.hidden = !ok;
+        if (ok) { n++; t.classList.add('visible'); }
+      });
+      pills.forEach(function (p) { p.setAttribute('aria-pressed', String(p.getAttribute('data-filter') === key)); });
+      if (status) status.textContent = n + (n > 1 ? ' réalisations affichées' : ' réalisation affichée');
+    }
+    pills.forEach(function (p) { p.addEventListener('click', function () { apply(p.getAttribute('data-filter')); }); });
+  });
+})();
