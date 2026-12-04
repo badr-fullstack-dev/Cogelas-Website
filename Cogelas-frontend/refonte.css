@@ -372,3 +372,6 @@ main > section.qs.s--tint { background:var(--tint); }
   .qs-pair--rev .qs-fig { order:-1; }
 }
 main > section.qs:first-of-type { padding-bottom:0; }
+/* Photo source de 650 px de large : format naturel 3:2, jamais agrandie au-delà de sa taille */
+.qs-fig--ferraillage img { aspect-ratio:650 / 433; }
+.qs-fig--ferraillage { max-width:650px; }
