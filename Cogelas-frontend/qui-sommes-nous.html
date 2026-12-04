@@ -25,385 +25,12 @@
   <meta name="twitter:image" content="https://cogelas.fr/media/og-image.jpg">
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
   <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Archivo+Black&family=Archivo+Narrow:wght@500;600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@700;800&family=Montserrat:wght@200;300;400;500;600;700;900&family=Jost:wght@300;400;500;600;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <style>
-    :root {
-      --red: #D9000D;
-      --ink: #0a0d12;
-      --ink-soft: #2c3340;
-      --ink-mute: #5a5f6a;
-      --paper: #f3f0eb;
-      --paper-soft: #ece8df;
-      --rule: #d4cfc4;
-      --white: #fefcfb;
-    }
-
-    .atb4 { background: var(--paper); color: var(--ink); font-family: "Montserrat", sans-serif; }
-    .atb4 ::selection { background: var(--ink); color: var(--paper); }
-
-    /* Breadcrumb strip */
-    .atb4-strip {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 104px 48px 0;
-      display: flex;
-      justify-content: space-between;
-      font-size: 10px;
-      letter-spacing: 3px;
-      text-transform: uppercase;
-      color: var(--ink-mute);
-      font-weight: 600;
-    }
-    .atb4-strip a { color: var(--ink-mute); text-decoration: none; }
-    .atb4-strip a:hover, .atb4-strip a:focus-visible { color: var(--red); }
-    .atb4-strip span[aria-current] { color: var(--ink); }
-
-    /* HERO — black info-box + giant stencil title */
-    .atb4-hero {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 48px 48px 80px;
-      display: grid;
-      grid-template-columns: minmax(280px, 380px) 1fr;
-      gap: 56px;
-      align-items: stretch;
-    }
-    .atb4-hero-block {
-      background: var(--ink);
-      color: var(--paper);
-      padding: 32px 32px 24px;
-      display: flex;
-      flex-direction: column;
-      justify-content: space-between;
-      min-height: 280px;
-      position: relative;
-    }
-    .atb4-hero-block-eyebrow {
-      font-size: 11px;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      color: var(--paper);
-      font-weight: 600;
-      margin: 0;
-    }
-    .atb4-hero-block-eyebrow .accent { color: var(--red); }
-    .atb4-hero-block-sub {
-      font-size: 13px;
-      color: rgba(243,240,235,0.7);
-      font-weight: 400;
-      margin: 8px 0 0;
-      letter-spacing: 0.5px;
-    }
-    .atb4-hero-block-tags {
-      display: flex;
-      gap: 18px;
-      flex-wrap: wrap;
-      font-size: 10px;
-      letter-spacing: 2px;
-      text-transform: uppercase;
-      color: rgba(243,240,235,0.55);
-      font-weight: 500;
-    }
-    .atb4-hero-block-tags span:not(:last-child)::after {
-      content: " ·";
-      margin-left: 18px;
-      color: var(--red);
-    }
-
-    .atb4-hero-title {
-      display: flex;
-      flex-direction: column;
-      justify-content: center;
-    }
-    .atb4-hero-title h1 {
-      font-family: "Archivo Black", "Montserrat", sans-serif;
-      font-weight: 900;
-      font-size: clamp(56px, 8.5vw, 132px);
-      line-height: 0.88;
-      letter-spacing: -3px;
-      margin: 0;
-      color: var(--ink);
-      text-transform: uppercase;
-    }
-    .atb4-hero-title h1 .line { display: block; }
-    .atb4-hero-title h1 .line.accent { color: var(--red); }
-
-    /* Red rule + caps lede */
-    .atb4-lede-wrap {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 0 48px;
-      border-top: 2px solid var(--red);
-    }
-    .atb4-lede {
-      max-width: 920px;
-      margin: 0;
-      padding: 40px 0 80px;
-      font-family: "Archivo Narrow", "Montserrat", sans-serif;
-      font-weight: 700;
-      font-size: clamp(20px, 2vw, 28px);
-      line-height: 1.45;
-      text-transform: uppercase;
-      letter-spacing: 1px;
-      color: var(--red);
-    }
-
-    /* Paired blocks */
-    .atb4-pairs {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 0 48px;
-      display: flex;
-      flex-direction: column;
-      gap: 96px;
-    }
-    .atb4-pair {
-      display: grid;
-      grid-template-columns: 1fr 1fr;
-      gap: 56px;
-      align-items: center;
-    }
-    .atb4-pair.alt { grid-template-columns: 1fr 1fr; }
-
-    .atb4-figure {
-      position: relative;
-      aspect-ratio: 4 / 3;
-      overflow: hidden;
-      background: var(--paper-soft);
-    }
-    .atb4-figure picture { display: contents; }
-    .atb4-figure img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .atb4-figure-label {
-      position: absolute;
-      writing-mode: vertical-rl;
-      top: 16px;
-      bottom: 16px;
-      padding: 14px 8px;
-      font-size: 10px;
-      font-weight: 700;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      color: var(--red);
-      background: var(--paper);
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      margin: 0;
-    }
-    .atb4-figure-label.left { left: 16px; }
-    .atb4-figure-label.right { right: 16px; transform: rotate(180deg); }
-    .atb4-figure-label .num {
-      color: var(--ink);
-      font-family: "Archivo Black", sans-serif;
-      font-size: 13px;
-      letter-spacing: 0;
-    }
-
-    .atb4-pair-text { padding: 0 12px; }
-    .atb4-pair-mark {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      font-size: 10px;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      color: var(--ink-mute);
-      font-weight: 700;
-      margin: 0 0 24px;
-    }
-    .atb4-pair-mark::before {
-      content: "";
-      width: 28px;
-      height: 2px;
-      background: var(--red);
-      flex: 0 0 28px;
-    }
-    .atb4-pair-text h3 {
-      font-family: "Archivo Black", "Montserrat", sans-serif;
-      font-weight: 900;
-      font-size: clamp(28px, 3vw, 40px);
-      line-height: 1.05;
-      letter-spacing: -1px;
-      text-transform: uppercase;
-      margin: 0 0 24px;
-      color: var(--ink);
-    }
-    .atb4-pair-text p {
-      font-size: 15px;
-      line-height: 1.8;
-      color: var(--ink-soft);
-      margin: 0 0 16px;
-      max-width: 480px;
-    }
-    .atb4-pair-text p:last-child { margin-bottom: 0; }
-    .atb4-pair-text ol {
-      list-style: none;
-      counter-reset: discipline;
-      margin: 0;
-      padding: 0;
-      max-width: 480px;
-    }
-    .atb4-pair-text ol li {
-      counter-increment: discipline;
-      position: relative;
-      padding: 14px 0 14px 56px;
-      border-top: 1px solid var(--rule);
-      font-size: 14px;
-      line-height: 1.65;
-      color: var(--ink-soft);
-    }
-    .atb4-pair-text ol li:last-child { border-bottom: 1px solid var(--rule); }
-    .atb4-pair-text ol li::before {
-      content: counter(discipline, decimal-leading-zero);
-      position: absolute;
-      left: 0;
-      top: 14px;
-      font-family: "Archivo Black", sans-serif;
-      color: var(--red);
-      font-size: 14px;
-      letter-spacing: 0;
-    }
-    .atb4-pair-text ol li strong {
-      display: block;
-      color: var(--ink);
-      font-family: "Archivo Black", "Montserrat", sans-serif;
-      font-size: 13px;
-      letter-spacing: 1px;
-      text-transform: uppercase;
-      margin-bottom: 4px;
-    }
-
-    /* Third feature variant — black caption overlay */
-    .atb4-overlay {
-      position: relative;
-      aspect-ratio: 16 / 10;
-      overflow: hidden;
-      background: var(--paper-soft);
-    }
-    .atb4-overlay picture { display: contents; }
-    .atb4-overlay img {
-      width: 100%;
-      height: 100%;
-      object-fit: cover;
-      display: block;
-    }
-    .atb4-overlay-caption {
-      position: absolute;
-      right: 0;
-      bottom: 0;
-      width: min(46%, 420px);
-      padding: 28px 32px;
-      background: var(--ink);
-      color: var(--paper);
-    }
-    .atb4-overlay-caption h3 {
-      font-family: "Archivo Black", sans-serif;
-      font-weight: 900;
-      font-size: clamp(20px, 1.6vw, 26px);
-      line-height: 1.1;
-      letter-spacing: -0.5px;
-      text-transform: uppercase;
-      margin: 0 0 16px;
-      color: var(--paper);
-    }
-    .atb4-overlay-caption h3 .accent { color: var(--red); }
-    .atb4-overlay-caption ul {
-      list-style: none;
-      padding: 0;
-      margin: 0;
-    }
-    .atb4-overlay-caption ul li {
-      display: grid;
-      grid-template-columns: 60px 1fr;
-      gap: 12px;
-      padding: 8px 0;
-      border-top: 1px solid rgba(243,240,235,0.18);
-      font-size: 12px;
-      line-height: 1.5;
-      color: rgba(243,240,235,0.85);
-    }
-    .atb4-overlay-caption ul li:first-child { border-top: 0; }
-    .atb4-overlay-caption ul li b {
-      font-family: "Archivo Black", sans-serif;
-      font-weight: 900;
-      color: var(--red);
-      letter-spacing: 0;
-    }
-
-    .atb4-third {
-      max-width: 1280px;
-      margin: 0 auto;
-      padding: 96px 48px 0;
-    }
-    .atb4-third-mark {
-      display: flex;
-      align-items: center;
-      gap: 14px;
-      font-size: 10px;
-      letter-spacing: 4px;
-      text-transform: uppercase;
-      color: var(--ink-mute);
-      font-weight: 700;
-      margin: 0 0 24px;
-    }
-    .atb4-third-mark::before {
-      content: "";
-      width: 28px;
-      height: 2px;
-      background: var(--red);
-      flex: 0 0 28px;
-    }
-
-    /* Closing band */
-    .atb4-close {
-      margin-top: 120px;
-      background: var(--red);
-      color: var(--paper);
-      padding: 96px 48px;
-      text-align: center;
-    }
-    .atb4-close p {
-      max-width: 1100px;
-      margin: 0 auto;
-      font-family: "Archivo Black", sans-serif;
-      font-weight: 900;
-      font-size: clamp(28px, 3.6vw, 52px);
-      line-height: 1.1;
-      letter-spacing: -1px;
-      text-transform: uppercase;
-      color: var(--paper);
-    }
-    .atb4-close p .ink { color: var(--ink); }
-
-    /* Mobile collapse */
-    @media (max-width: 992px) {
-      .atb4-strip { padding: 96px 20px 0; }
-      .atb4-hero { padding: 32px 20px 56px; grid-template-columns: 1fr; gap: 28px; }
-      .atb4-hero-block { min-height: 200px; }
-      .atb4-lede-wrap { padding: 0 20px; }
-      .atb4-lede { padding: 28px 0 56px; }
-      .atb4-pairs { padding: 0 20px; gap: 64px; }
-      .atb4-pair, .atb4-pair.alt { grid-template-columns: 1fr; gap: 28px; }
-      .atb4-pair.alt .atb4-figure { order: -1; }
-      .atb4-figure-label.left { left: 0; }
-      .atb4-figure-label.right { right: 0; }
-      .atb4-third { padding: 64px 20px 0; }
-      .atb4-overlay-caption { width: 70%; padding: 20px 22px; }
-      .atb4-close { padding: 64px 20px; margin-top: 80px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      *, *::before, *::after { animation: none !important; transition: none !important; }
-    }
-  </style>
+  <link rel="stylesheet" href="refonte.css?v=3">
+  <script src="refonte.js?v=1"></script>
 </head>
-<body class="atb4">
+<body>
 
   <a href="#main-content" class="skip-link">Aller au contenu principal</a>
 
@@ -458,110 +85,86 @@
       </div>
     </section>
 
-    <div class="atb4-lede-wrap">
-      <p class="atb4-lede">
-        Bâtir avec confiance depuis plus de 25 ans. Une direction qui parle le langage du terrain, de la technique et de l'efficacité.
-      </p>
-    </div>
+    <section class="s qs" aria-label="Histoire et méthode">
+      <div class="wrap">
+        <p class="qs-lede reveal">Bâtir avec confiance depuis plus de 25 ans. Une direction qui parle le langage du terrain, de la technique et de l'efficacité.</p>
+      </div>
+    </section>
 
-    <section class="atb4-pairs" aria-label="Histoire et méthode">
-
-      <article class="atb4-pair">
-        <div class="atb4-figure">
-          <picture>
-            <img src="media/Qui%20somme%20nous/image.webp" alt="Chantier Cogelas — équipes au travail sur un chantier de gros œuvre" loading="lazy" decoding="async">
-          </picture>
-          <p class="atb4-figure-label left" aria-hidden="true">
-            <span class="num">01</span>
-            L'entreprise · Île-de-France · Depuis 1999
-          </p>
+    <section class="s qs" aria-labelledby="qs-t1">
+      <div class="wrap qs-pair">
+        <figure class="qs-fig reveal">
+          <img src="media/Qui%20somme%20nous/image.webp" alt="Chantier Cogelas — équipes au travail sur un chantier de gros œuvre" loading="lazy" decoding="async">
+          <figcaption><b>01</b> L'entreprise · Île-de-France · Depuis 1999</figcaption>
+        </figure>
+        <div class="qs-text reveal">
+          <p class="qs-label">№ 01 · L'entreprise</p>
+          <h2 id="qs-t1">Bâtir sur des fondations solides.</h2>
+          <p>COGELAS est née d'une conviction simple : le secteur du bâtiment a besoin de partenaires agiles, capables de relever des défis techniques complexes sans la lourdeur administrative des grands groupes.</p><p>Portée par une direction cumulant plus de 25 ans d'expérience métier, notre entreprise incarne la nouvelle génération d'entrepreneurs engagés. Nous ne sommes pas de simples exécutants — nous sommes des stratèges du chantier, impliqués de la phase d'étude jusqu'à la livraison finale.</p>
         </div>
-        <div class="atb4-pair-text">
-          <p class="atb4-pair-mark">№ 01 · L'entreprise</p>
-          <h3>Bâtir sur des fondations solides.</h3>
-          <p>COGELAS est née d'une conviction simple : le secteur du bâtiment a besoin de partenaires agiles, capables de relever des défis techniques complexes sans la lourdeur administrative des grands groupes.</p>
-          <p>Portée par une direction cumulant plus de 25 ans d'expérience métier, notre entreprise incarne la nouvelle génération d'entrepreneurs engagés. Nous ne sommes pas de simples exécutants — nous sommes des stratèges du chantier, impliqués de la phase d'étude jusqu'à la livraison finale.</p>
-        </div>
-      </article>
+      </div>
+    </section>
 
-      <article class="atb4-pair alt">
-        <div class="atb4-pair-text">
-          <p class="atb4-pair-mark">№ 02 · Méthode</p>
-          <h3>Étudier. Maîtriser. Tenir.</h3>
-          <ol>
-            <li>
-              <strong>Études en amont</strong>
-              Nous analysons les contraintes du site, la faisabilité technique et le cahier des charges pour anticiper chaque interface entre corps d'état.
-            </li>
-            <li>
-              <strong>Maîtrise du chantier</strong>
-              Coordination quotidienne, contrôle qualité à chaque phase, pilotage budgétaire serré. Vous gardez la visibilité, nous portons l'exécution.
-            </li>
-            <li>
-              <strong>Engagement délais</strong>
-              Un planning tenu n'est pas une promesse, c'est une discipline. Réunions hebdomadaires, alertes proactives, livraison conforme.
-            </li>
+    <section class="s qs s--tint" aria-labelledby="qs-t2">
+      <div class="wrap qs-pair qs-pair--rev">
+        <div class="qs-text reveal">
+          <p class="qs-label">№ 02 · Méthode</p>
+          <h2 id="qs-t2">Étudier. Maîtriser. Tenir.</h2>
+          <ol class="qs-steps">
+            <li class="reveal"><span class="qs-n">01</span><div><h3>Études en amont</h3><p>Nous analysons les contraintes du site, la faisabilité technique et le cahier des charges pour anticiper chaque interface entre corps d'état.</p></div></li>
+            <li class="reveal"><span class="qs-n">02</span><div><h3>Maîtrise du chantier</h3><p>Coordination quotidienne, contrôle qualité à chaque phase, pilotage budgétaire serré. Vous gardez la visibilité, nous portons l'exécution.</p></div></li>
+            <li class="reveal"><span class="qs-n">03</span><div><h3>Engagement délais</h3><p>Un planning tenu n'est pas une promesse, c'est une discipline. Réunions hebdomadaires, alertes proactives, livraison conforme.</p></div></li>
           </ol>
         </div>
-        <div class="atb4-figure">
-          <picture>
-            <img src="media/Qui%20somme%20nous/image%202.png" alt="Pelle mécanique Volvo en intervention sur un chantier de terrassement Cogelas" loading="lazy" decoding="async">
-          </picture>
-          <p class="atb4-figure-label right" aria-hidden="true">
-            <span class="num">02</span>
-            Méthode · 3 disciplines · Tenue de planning
-          </p>
-        </div>
-      </article>
-
+        <figure class="qs-fig reveal">
+          <img src="media/Qui%20somme%20nous/image%202.png" alt="Pelle mécanique Volvo en intervention sur un chantier de terrassement Cogelas" loading="lazy" decoding="async">
+          <figcaption><b>02</b> Méthode · 3 disciplines · Tenue de planning</figcaption>
+        </figure>
+      </div>
     </section>
 
   </main>
 
-  <footer class="footer" id="contact">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <a href="index.html" class="logo">
-          <img src="media/logo.png" alt="Cogelas">
-        </a>
+  <footer class="ft" id="contact">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a href="index.html" class="ft-logo"><img src="media/logo.png" alt="Cogelas"></a>
         <p>Pour vous, nous aménageons le meilleur.</p>
-        <a class="rge-badge" href="https://www.qualibat.com/" target="_blank" rel="noopener noreferrer" aria-label="Certifié RGE Qualibat (nouvel onglet)">
-          <img src="media/RGE.webp" alt="Certifié RGE Qualibat — label de fiabilité" width="96" height="96" loading="lazy" decoding="async">
-        </a>
+        <a class="rge" href="https://www.qualibat.com/" target="_blank" rel="noopener noreferrer" aria-label="Certifié RGE Qualibat (nouvel onglet)"><img src="media/RGE.webp" alt="Certifié RGE Qualibat — label de fiabilité" width="96" height="96" loading="lazy"></a>
       </div>
       <div>
-        <div class="footer-social">
-          <span>Nous suivre</span>
-          <a href="https://www.linkedin.com/company/lagny-construction/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvel onglet)">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9000D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-        </div>
-        <div class="footer-details">
-          <div>
-            <p class="detail-label">Adresse</p>
-            <p class="detail-value">17 rue Parmentier,<br>95190 Goussainville</p>
-          </div>
-          <div>
-            <p class="detail-label">Email</p>
-            <p class="detail-value"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
-          </div>
-          <div>
-            <p class="detail-label">Téléphone</p>
-            <p class="detail-value"><a href="tel:+33170928129">01 70 92 81 29</a></p>
-          </div>
-        </div>
-        <div class="footer-links">
-          <a href="mentions-legales.html">Mentions légales</a>
-          <a href="politique-de-confidentialite.html">Politique de confidentialité</a>
-        </div>
+        <p class="ft-h">Coordonnées</p>
+        <p class="ft-l">Adresse</p><p class="ft-v">17 rue Parmentier,<br>95190 Goussainville</p>
+        <p class="ft-l">Email</p><p class="ft-v"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
+        <p class="ft-l">Téléphone</p><p class="ft-v"><a href="tel:+33170928129">01 70 92 81 29</a></p>
+      </div>
+      <div>
+        <p class="ft-h">Plan du site</p>
+        <ul class="ft-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+          <li><a href="planchers-techniques.html">Planchers techniques surélevés</a></li>
+          <li><a href="revetement-de-sol.html">Revêtement de sol</a></li>
+          <li><a href="terrassement.html">Terrassement et Assainissement</a></li>
+          <li><a href="maconnerie.html">Maçonnerie / Gros Œuvre</a></li>
+          <li><a href="isolation-thermique.html">Isolation thermique par l'extérieur</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="ft-h">Informations</p>
+        <ul class="ft-list">
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="politique-de-confidentialite.html">Politique de confidentialité</a></li>
+        </ul>
+        <p class="ft-h ft-h--2">Nous suivre</p>
+        <a class="ft-in" href="https://www.linkedin.com/company/lagny-construction/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvel onglet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 Cogelas. Tous droits réservés.</p>
-    </div>
+    <p class="ft-bottom">© 2026 Cogelas. Tous droits réservés.</p>
   </footer>
 
   <script src="script.js"></script>
-
 </body>
 </html>
