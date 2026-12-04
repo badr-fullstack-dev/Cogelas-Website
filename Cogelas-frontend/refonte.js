@@ -45,7 +45,7 @@
 (function () {
   document.addEventListener('DOMContentLoaded', function () {
     var bar = document.querySelector('[data-filters]');
-    var tiles = Array.prototype.slice.call(document.querySelectorAll('.rl-grid .tile'));
+    var tiles = Array.prototype.slice.call(document.querySelectorAll('.refs6 .tile'));
     if (!bar || !tiles.some(function (t) { return t.hasAttribute('data-expertise'); })) return;
     bar.hidden = false;
     var status = document.querySelector('[data-filter-status]');
