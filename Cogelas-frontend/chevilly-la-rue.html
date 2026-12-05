@@ -21,8 +21,11 @@
   <meta name="twitter:description" content="Construction de 130 logements collectifs à Chevilly-la-Rue. Gros œuvre et second œuvre réalisés par Cogelas.">
   <meta name="twitter:image" content="https://cogelas.fr/media/og-image.jpg">
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@700;800&family=Montserrat:wght@200;300;400;500;600;700;900&family=Jost:wght@300;400;500;600;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="refonte.css?v=13">
+  <link rel="stylesheet" href="fiche-projet.css?v=6">
+  <script src="refonte.js?v=6"></script>
 </head>
 <body>
 
@@ -70,96 +73,142 @@
 
   <main id="main-content">
 
-    <section class="page-hero" style="background-image: url('media/chevily%20la%20rue/1.jpg');">
-      <div class="page-hero-overlay"></div>
-      <div class="page-hero-content">
-        <nav aria-label="Fil d'Ariane">
-          <p class="breadcrumb"><a href="index.html">Accueil</a> › <a href="realisations.html">Réalisations</a> › <span aria-current="page">Logements collectifs — Chevilly-la-Rue</span></p>
-        </nav>
-        <h1>Logements collectifs — Chevilly-la-Rue</h1>
-        <p>Construction de 130 logements neufs — gros œuvre et second œuvre</p>
+    <section class="qs-hero fp-hero" aria-labelledby="fp-h1">
+      <div class="wrap">
+        <nav aria-label="Fil d'Ariane"><p class="qs-crumb"><a href="index.html">Accueil</a> › <a href="realisations.html">Réalisations</a> › <span aria-current="page">Chevilly-Larue : construction de 130 logements collectifs</span></p></nav>
+        <h1 id="fp-h1">Chevilly-Larue : construction de 130 logements collectifs</h1>
+        <p class="qs-accroche">Chevilly-Larue (94) · Construction neuve</p>
       </div>
     </section>
 
-    <section class="project-gallery project-gallery--grid reveal" aria-labelledby="gallery-title">
-      <h2 id="gallery-title" class="project-gallery-title">Galerie du chantier</h2>
-      <figure class="project-gallery-item">
-        <img src="media/chevily%20la%20rue/2.jpg" alt="Façade des logements collectifs Cogelas à Chevilly-la-Rue" loading="lazy">
-      </figure>
-      <figure class="project-gallery-item">
-        <img src="media/chevily%20la%20rue/3.jpg" alt="Chantier en cours — gros œuvre des logements à Chevilly-la-Rue" loading="lazy">
-      </figure>
-      <figure class="project-gallery-item">
-        <img src="media/chevily%20la%20rue/4.jpg" alt="Vue d'ensemble du chantier de Chevilly-la-Rue" loading="lazy">
-      </figure>
-      <figure class="project-gallery-item">
-        <img src="media/chevily%20la%20rue/5.jpg" alt="Chantier des logements collectifs de Chevilly-la-Rue, vue extérieure" loading="lazy">
-      </figure>
+    <section class="fp-photo" aria-label="Photo principale du projet">
+      <div class="wrap">
+        <figure class="fp-photo-fig"><img src="media/chevily%20la%20rue/principale-800.webp" srcset="media/chevily%20la%20rue/principale-800.webp 800w, media/chevily%20la%20rue/principale-1600.webp 1600w" sizes="(min-width:1140px) 1100px, 100vw" alt="Chantier des logements collectifs de Chevilly-la-Rue" width="1600" height="1200" loading="eager" fetchpriority="high" decoding="async"></figure>
+      </div>
     </section>
 
-    <section class="content-section content-section--centered reveal" aria-labelledby="specs-title">
-      <div class="content-section-text">
-        <h2 id="specs-title">Caractéristiques</h2>
-        <ul class="project-spec-list">
-          <li><strong>Localisation :</strong> Chevilly-la-Rue (94)</li>
-          <li><strong>Programme :</strong> 130 logements collectifs neufs</li>
-          <li><strong>Type d'intervention :</strong> Gros œuvre + second œuvre</li>
+    <section class="s fp fp-kpis-sec" aria-label="Chiffres clés">
+      <div class="wrap">
+        <ul class="fp-kpis">
+          <li class="reveal"><span class="fp-num">130</span><span class="fp-lab">Logements</span><p>Logements collectifs</p></li>
+          <li class="reveal"><span class="fp-num">12 300<small> m²</small></span><span class="fp-lab">De voiles béton</span><p>Infrastructure et superstructure</p></li>
+          <li class="reveal"><span class="fp-num">12 200<small> m²</small></span><span class="fp-lab">De planchers béton</span><p>Gros œuvre</p></li>
         </ul>
       </div>
     </section>
 
-    <div class="cta-banner">
-      <h2>J'ai un projet !</h2>
-      <p>Obtenez votre devis gratuit</p>
-      <a href="contact.html" class="cta-banner-btn">Nous contacter</a>
-    </div>
+    <section class="s fp s--tint" aria-labelledby="fp-t1">
+      <div class="wrap fp-cols">
+        <div class="fp-enjeux reveal">
+          <p class="st-label fp-label"><span>Le projet</span></p>
+          <h2 class="fp-h2" id="fp-t1">Enjeux du chantier</h2>
+          <p>Construction neuve de 130 logements collectifs à Chevilly-Larue.</p>
+          <p>Notre intervention comprend le gros œuvre et le second œuvre : fondations, infrastructure et superstructure en béton armé, escaliers, balcons et bassin de rétention.</p>
+        </div>
+        <aside class="fp-card reveal" aria-labelledby="fp-t2">
+          <h2 id="fp-t2">Données du projet</h2>
+          <table class="fp-table">
+            <tbody>
+              <tr><th scope="row">Lieu</th><td>Chevilly-Larue (94)</td></tr>
+              <tr><th scope="row">Client</th><td>Nexity / SBG Lutèce</td></tr>
+              <tr><th scope="row">Type</th><td>Construction neuve</td></tr>
+              <tr><th scope="row">Nos travaux</th><td>Gros œuvre et second œuvre</td></tr>
+            </tbody>
+          </table>
+        </aside>
+      </div>
+    </section>
+
+    <section class="s fp" aria-labelledby="fp-t3">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>Intervention</span></p><h2 class="st-title" id="fp-t3">Nos prestations</h2></div>
+        <table class="fp-table fp-table--wide fp-table--text reveal">
+          <thead><tr><th scope="col">Prestation</th><th scope="col">Périmètre</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">Fondations</th><td>Environ 410 m³ de béton, 21 t d&#x27;aciers</td></tr>
+            <tr><th scope="row">Dallage de parking</th><td>2 480 m²</td></tr>
+            <tr><th scope="row">Bassin de rétention</th><td>80 m³</td></tr>
+            <tr><th scope="row">Voiles béton</th><td>Environ 12 300 m² (infrastructure et superstructure)</td></tr>
+            <tr><th scope="row">Planchers béton</th><td>Environ 12 200 m² et 310 m² de balcons</td></tr>
+            <tr><th scope="row">Escaliers préfabriqués</th><td>28 escaliers, acrotères 535 m², rupteurs thermiques 985 ml</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="s fp s--tint" aria-labelledby="fp-t4">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>Photos</span></p><h2 class="st-title" id="fp-t4">Galerie du chantier</h2></div>
+        <ul class="fp-gallery">
+          <li class="reveal"><button type="button" class="fp-thumb" data-full="media/chevily%20la%20rue/galerie-1-1600.webp" data-cap="Façade des logements collectifs Cogelas à Chevilly-la-Rue" aria-label="Agrandir la photo : Façade des logements collectifs Cogelas à Chevilly-la-Rue"><img src="media/chevily%20la%20rue/galerie-1-800.webp" srcset="media/chevily%20la%20rue/galerie-1-800.webp 800w, media/chevily%20la%20rue/galerie-1-1600.webp 1600w" sizes="(max-width:900px) 92vw, 600px" alt="Façade des logements collectifs Cogelas à Chevilly-la-Rue" width="800" height="600" loading="lazy" decoding="async"><span>Façade des logements collectifs Cogelas à Chevilly-la-Rue</span></button></li>
+          <li class="reveal"><button type="button" class="fp-thumb" data-full="media/chevily%20la%20rue/galerie-2-1600.webp" data-cap="Chantier en cours — gros œuvre des logements à Chevilly-la-Rue" aria-label="Agrandir la photo : Chantier en cours — gros œuvre des logements à Chevilly-la-Rue"><img src="media/chevily%20la%20rue/galerie-2-800.webp" srcset="media/chevily%20la%20rue/galerie-2-800.webp 800w, media/chevily%20la%20rue/galerie-2-1600.webp 1600w" sizes="(max-width:900px) 92vw, 600px" alt="Chantier en cours — gros œuvre des logements à Chevilly-la-Rue" width="800" height="600" loading="lazy" decoding="async"><span>Chantier en cours — gros œuvre des logements à Chevilly-la-Rue</span></button></li>
+          <li class="reveal"><button type="button" class="fp-thumb" data-full="media/chevily%20la%20rue/galerie-3-1600.webp" data-cap="Vue d&#x27;ensemble du chantier de Chevilly-la-Rue" aria-label="Agrandir la photo : Vue d&#x27;ensemble du chantier de Chevilly-la-Rue"><img src="media/chevily%20la%20rue/galerie-3-800.webp" srcset="media/chevily%20la%20rue/galerie-3-800.webp 800w, media/chevily%20la%20rue/galerie-3-1600.webp 1600w" sizes="(max-width:900px) 92vw, 600px" alt="Vue d&#x27;ensemble du chantier de Chevilly-la-Rue" width="800" height="525" loading="lazy" decoding="async"><span>Vue d&#x27;ensemble du chantier de Chevilly-la-Rue</span></button></li>
+          <li class="reveal"><button type="button" class="fp-thumb" data-full="media/chevily%20la%20rue/galerie-4-1600.webp" data-cap="Chantier des logements collectifs de Chevilly-la-Rue, vue extérieure" aria-label="Agrandir la photo : Chantier des logements collectifs de Chevilly-la-Rue, vue extérieure"><img src="media/chevily%20la%20rue/galerie-4-800.webp" srcset="media/chevily%20la%20rue/galerie-4-800.webp 800w, media/chevily%20la%20rue/galerie-4-1600.webp 1600w" sizes="(max-width:900px) 92vw, 600px" alt="Chantier des logements collectifs de Chevilly-la-Rue, vue extérieure" width="800" height="600" loading="lazy" decoding="async"><span>Chantier des logements collectifs de Chevilly-la-Rue, vue extérieure</span></button></li>
+        </ul>
+        <p class="fp-more reveal"><a class="btn-out" href="realisations.html">Tous les projets<svg class="btn-arrow" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#D9000D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 8h19M14 2l6 6-6 6"/></svg></a></p>
+      </div>
+    </section>
+
+    <section class="s s--grey cta" id="cta" aria-labelledby="cta-title">
+      <div class="wrap cta-grid">
+        <h2 class="cta-title" id="cta-title">Vous avez un projet comparable&nbsp;?</h2>
+        <div class="cta-right">
+          <p class="cta-sub">Obtenez votre devis gratuit</p>
+          <div class="cta-btns"><a class="btn" href="contact.html">Nous contacter</a></div>
+        </div>
+      </div>
+    </section>
 
   </main>
 
-  <footer class="footer" id="contact">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <a href="index.html" class="logo">
-          <img src="media/logo.png" alt="Cogelas">
-        </a>
+  <dialog class="fp-lb" id="fpLb" aria-label="Agrandissement de la photo">
+    <button type="button" class="fp-lb-x" aria-label="Fermer">×</button>
+    <button type="button" class="fp-lb-n fp-lb-prev" aria-label="Photo précédente">‹</button>
+    <figure><img src="" alt=""><figcaption></figcaption></figure>
+    <button type="button" class="fp-lb-n fp-lb-next" aria-label="Photo suivante">›</button>
+  </dialog>
+
+  <footer class="ft" id="contact">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a href="index.html" class="ft-logo"><img src="media/logo.png" alt="Cogelas"></a>
         <p>Pour vous, nous aménageons le meilleur.</p>
-        <a class="rge-badge" href="https://www.qualibat.com/" target="_blank" rel="noopener noreferrer" aria-label="Certifié RGE Qualibat (nouvel onglet)">
-          <img src="media/RGE.webp" alt="Certifié RGE Qualibat — label de fiabilité" width="96" height="96" loading="lazy" decoding="async">
-        </a>
+        <a class="rge" href="https://www.qualibat.com/" target="_blank" rel="noopener noreferrer" aria-label="Certifié RGE Qualibat (nouvel onglet)"><img src="media/RGE.webp" alt="Certifié RGE Qualibat — label de fiabilité" width="96" height="96" loading="lazy"></a>
       </div>
       <div>
-        <div class="footer-social">
-          <span>Nous suivre</span>
-          <a href="https://www.linkedin.com/company/lagny-construction/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvel onglet)">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9000D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-        </div>
-        <div class="footer-details">
-          <div>
-            <p class="detail-label">Adresse</p>
-            <p class="detail-value">17 rue Parmentier,<br>95190 Goussainville</p>
-          </div>
-          <div>
-            <p class="detail-label">Email</p>
-            <p class="detail-value"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
-          </div>
-          <div>
-            <p class="detail-label">Téléphone</p>
-            <p class="detail-value"><a href="tel:+33170928129">01 70 92 81 29</a></p>
-          </div>
-        </div>
-        <div class="footer-links">
-          <a href="mentions-legales.html">Mentions légales</a>
-          <a href="politique-de-confidentialite.html">Politique de confidentialité</a>
-        </div>
+        <p class="ft-h">Coordonnées</p>
+        <p class="ft-l">Adresse</p><p class="ft-v">17 rue Parmentier,<br>95190 Goussainville</p>
+        <p class="ft-l">Email</p><p class="ft-v"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
+        <p class="ft-l">Téléphone</p><p class="ft-v"><a href="tel:+33170928129">01 70 92 81 29</a></p>
+      </div>
+      <div>
+        <p class="ft-h">Plan du site</p>
+        <ul class="ft-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+          <li><a href="planchers-techniques.html">Planchers techniques surélevés</a></li>
+          <li><a href="revetement-de-sol.html">Revêtement de sol</a></li>
+          <li><a href="terrassement.html">Terrassement et Assainissement</a></li>
+          <li><a href="maconnerie.html">Maçonnerie / Gros Œuvre</a></li>
+          <li><a href="isolation-thermique.html">Isolation thermique par l'extérieur</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="ft-h">Informations</p>
+        <ul class="ft-list">
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="politique-de-confidentialite.html">Politique de confidentialité</a></li>
+        </ul>
+        <p class="ft-h ft-h--2">Nous suivre</p>
+        <a class="ft-in" href="https://www.linkedin.com/company/lagny-construction/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvel onglet)"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 Cogelas. Tous droits réservés.</p>
-    </div>
+    <p class="ft-bottom">© 2026 Cogelas. Tous droits réservés.</p>
   </footer>
 
   <script src="script.js"></script>
-
+  <script src="fiche-projet.js"></script>
 </body>
 </html>
