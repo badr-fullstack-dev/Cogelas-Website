@@ -272,7 +272,7 @@ main > section.s { position:relative; }
 /* --- sections blanches : angles discrets pour casser l'aplat --- */
 #refs { background:#fff; }
 #clients { background:url("data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 480 480%22 fill=%22none%22 stroke=%22%23001017%22 stroke-opacity=%22.07%22 stroke-width=%222%22%3E%3Cpolygon points=%22480,0 480,480 0,480%22/%3E%3Cpolygon points=%22480,110 480,480 110,480%22/%3E%3Cpolygon points=%22480,220 480,480 220,480%22/%3E%3C/svg%3E") right -80px bottom -40px/460px no-repeat, #fff; }
-#partners { background:linear-gradient(135deg,#fff 0%,#f3f5f8 100%); }
+#partners { background:#FFFFFF; }
 main > section#refs::before, main > section#partners::before { content:''; position:absolute; top:0; left:max(24px,calc(50% - 546px)); width:64px; height:4px; background:var(--accent); }
 
 /* ===== Mise à jour retours : bleu plus vivant, planchers sans recadrage, CTA et cartes simplifiés ===== */
