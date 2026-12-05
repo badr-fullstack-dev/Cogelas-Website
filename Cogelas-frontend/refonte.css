@@ -415,6 +415,8 @@ a.tile .rl-more::after { content:' →'; color:#FF998A; }
 @media (prefers-reduced-motion:reduce) { .rl-pill, .rl-pill::after { transition:none; } }
 
 /* Accueil — titre du hero : Montserrat 700, capitales larges (variante C). Limité à .hero (index.html uniquement). */
-.hero .hero-content h1 { font-family:'Montserrat',system-ui,sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:.1em; font-size:clamp(23.04px,3.312vw,40.32px); line-height:1.1; color:#fff; text-shadow:0 1px 8px rgba(0,16,23,.35); text-wrap:balance; font-synthesis:none; }
-.hero .hero-content h1 .hero-accent { color:#FF7A7A; text-shadow:0 0 10px rgba(0,16,23,.85), 0 0 22px rgba(0,16,23,.6), 0 1px 3px rgba(0,16,23,.6); }
+.hero .hero-content h1 { font-family:'Montserrat',system-ui,sans-serif; font-weight:700; text-transform:uppercase; letter-spacing:.1em; font-size:clamp(23.04px,3.312vw,40.32px); line-height:1.1; color:#fff; text-shadow:0 2px 12px rgba(0,0,0,.55); text-wrap:balance; font-synthesis:none; }
+/* Calque sombre renforcé derrière le titre (+15 % au centre), le dégradé d'origine est conservé */
+.hero .hero-overlay { background:radial-gradient(ellipse 55% 42% at 50% 46%, rgba(0,10,15,.15) 0%, rgba(0,10,15,.15) 45%, rgba(0,10,15,0) 100%), linear-gradient(180deg, rgba(0,16,23,0.5) 0%, rgba(0,16,23,0.7) 100%); }
+.hero .hero-content h1 .hero-accent { color:#D9000D; }
 @media (max-width:480px) { .hero .hero-content h1 { font-size:clamp(18px,5.6vw,23px); } }
