@@ -420,3 +420,12 @@ a.tile .rl-more::after { content:' →'; color:#FF998A; }
 .hero .hero-overlay { background:radial-gradient(ellipse 55% 42% at 50% 46%, rgba(0,10,15,.15) 0%, rgba(0,10,15,.15) 45%, rgba(0,10,15,0) 100%), linear-gradient(180deg, rgba(0,16,23,0.5) 0%, rgba(0,16,23,0.7) 100%); }
 .hero .hero-content h1 .hero-accent { color:#D9000D; }
 @media (max-width:480px) { .hero .hero-content h1 { font-size:clamp(18px,5.6vw,23px); } }
+
+/* ===== Pages Expertises (ajout de classes réutilisables, aucune règle existante modifiée) ===== */
+.ex-rows { list-style:none; margin:0 auto; padding:0; max-width:960px; border-top:1px solid rgba(0,16,23,.14); }
+.ex-rows li { display:grid; grid-template-columns:minmax(0,.9fr) minmax(0,2fr); gap:8px 40px; padding:22px 4px; border-bottom:1px solid rgba(0,16,23,.14); }
+.ex-rows h3 { margin:0; font-family:var(--f-title); font-weight:500; font-size:1.2rem; line-height:1.3; color:var(--primary); }
+.ex-rows p { margin:0; font-family:var(--f-body); font-size:16.5px; line-height:1.65; color:#33414a; }
+.ex-more { margin-top:var(--title-gap); text-align:center; }
+@media (min-width:1001px) { .refs6--three { grid-template-columns:repeat(3,minmax(0,1fr)); } }
+@media (max-width:700px) { .ex-rows li { grid-template-columns:minmax(0,1fr); } }
