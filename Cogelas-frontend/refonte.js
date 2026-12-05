@@ -50,6 +50,10 @@
     bar.hidden = false;
     var status = document.querySelector('[data-filter-status]');
     var pills = Array.prototype.slice.call(bar.querySelectorAll('[data-filter]'));
+    function count(key) {
+      return tiles.filter(function (t) { return key === 'all' || (t.getAttribute('data-expertise') || '').split(/\s+/).indexOf(key) > -1; }).length;
+    }
+    pills.forEach(function (p) { var c = p.querySelector('.rl-count'); if (c) c.textContent = count(p.getAttribute('data-filter')); });
     function apply(key) {
       var n = 0;
       tiles.forEach(function (t) {
@@ -60,6 +64,11 @@
       pills.forEach(function (p) { p.setAttribute('aria-pressed', String(p.getAttribute('data-filter') === key)); });
       if (status) status.textContent = n + (n > 1 ? ' réalisations affichées' : ' réalisation affichée');
     }
-    pills.forEach(function (p) { p.addEventListener('click', function () { apply(p.getAttribute('data-filter')); }); });
+    pills.forEach(function (p) {
+      p.addEventListener('click', function () {
+        apply(p.getAttribute('data-filter'));
+        if (bar.scrollWidth > bar.clientWidth) bar.scrollLeft = p.offsetLeft - (bar.clientWidth - p.offsetWidth) / 2;
+      });
+    });
   });
 })();

@@ -26,8 +26,8 @@
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@700;800&family=Montserrat:wght@200;300;400;500;600;700;900&family=Jost:wght@300;400;500;600;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link rel="stylesheet" href="refonte.css?v=13">
-  <script src="refonte.js?v=6"></script>
+  <link rel="stylesheet" href="refonte.css?v=14">
+  <script src="refonte.js?v=7"></script>
 </head>
 <body>
 
@@ -87,38 +87,14 @@
     <section class="s s--refs rl" aria-label="Liste des réalisations">
       <div class="wrap">
         <div class="rl-filters reveal" role="group" aria-label="Filtrer les réalisations par expertise" hidden data-filters>
-          <button type="button" class="rl-pill" data-filter="all" aria-pressed="true">Tous</button>
-          <button type="button" class="rl-pill" data-filter="planchers" aria-pressed="false">Planchers techniques</button>
-          <button type="button" class="rl-pill" data-filter="terrassement" aria-pressed="false">VRD / Terrassement</button>
-          <button type="button" class="rl-pill" data-filter="maconnerie" aria-pressed="false">Maçonnerie</button>
-          <button type="button" class="rl-pill" data-filter="chapes" aria-pressed="false">Chapes</button>
+          <button type="button" class="rl-pill" data-filter="all" aria-pressed="true">Tous <sup class="rl-count"></sup></button>
+          <button type="button" class="rl-pill" data-filter="planchers" aria-pressed="false">Planchers techniques <sup class="rl-count"></sup></button>
+          <button type="button" class="rl-pill" data-filter="terrassement" aria-pressed="false">VRD / Terrassement <sup class="rl-count"></sup></button>
+          <button type="button" class="rl-pill" data-filter="maconnerie" aria-pressed="false">Maçonnerie <sup class="rl-count"></sup></button>
+          <button type="button" class="rl-pill" data-filter="chapes" aria-pressed="false">Chapes <sup class="rl-count"></sup></button>
         </div>
         <p class="sr-only" role="status" aria-live="polite" data-filter-status></p>
         <div class="refs6">
-          <a class="tile tile--compact reveal" data-expertise="chapes" href="zac-porte-pouchet-paris.html">
-            <div class="bg" style="background-image:url('media/zac-porte-pouchet-paris/principale-800.webp')" role="img" aria-label="ZAC Porte Pouchet : immeuble de logements — Paris 17e"></div>
-            <div class="cap"><h3>ZAC Porte Pouchet : immeuble de logements</h3><p>Chapes · Paris 17e</p><span class="rl-more">Voir le projet</span></div>
-          </a>
-          <a class="tile tile--compact reveal" data-expertise="chapes" href="kremlin-bicetre-21-logements.html">
-            <div class="bg" style="background-image:url('media/kremlin-bicetre-21-logements/principale-800.webp')" role="img" aria-label="Le Kremlin-Bicêtre : construction de 21 logements — Le Kremlin-Bicêtre"></div>
-            <div class="cap"><h3>Le Kremlin-Bicêtre : construction de 21 logements</h3><p>Chapes · Le Kremlin-Bicêtre</p><span class="rl-more">Voir le projet</span></div>
-          </a>
-          <a class="tile tile--compact reveal" data-expertise="chapes" href="serenity-clamart.html">
-            <div class="bg" style="background-image:url('media/serenity-clamart/principale-800.webp')" role="img" aria-label="Serenity : construction de 52 logements — Clamart"></div>
-            <div class="cap"><h3>Serenity : construction de 52 logements</h3><p>Chapes · Clamart</p><span class="rl-more">Voir le projet</span></div>
-          </a>
-          <a class="tile tile--compact reveal" data-expertise="chapes" href="residence-seniors-lagny.html">
-            <div class="bg" style="background-image:url('media/residence-seniors-lagny/principale-800.webp')" role="img" aria-label="Résidence services seniors à Lagny-sur-Marne — Lagny-sur-Marne"></div>
-            <div class="cap"><h3>Résidence services seniors à Lagny-sur-Marne</h3><p>Chapes · Lagny-sur-Marne</p><span class="rl-more">Voir le projet</span></div>
-          </a>
-          <a class="tile tile--compact reveal" data-expertise="chapes" href="gabriel-peri-bezons.html">
-            <div class="bg" style="background-image:url('media/gabriel-peri-bezons/principale-800.webp')" role="img" aria-label="Avenue Gabriel Péri : construction de 79 logements — Bezons"></div>
-            <div class="cap"><h3>Avenue Gabriel Péri : construction de 79 logements</h3><p>Chapes · Bezons</p><span class="rl-more">Voir le projet</span></div>
-          </a>
-          <a class="tile tile--compact reveal" data-expertise="chapes" href="faubourg-61-montreuil.html">
-            <div class="bg" style="background-image:url('media/faubourg-61-montreuil/galerie-1-800.webp');background-position:center 75%" role="img" aria-label="Faubourg 61 : construction de logements sociaux — Montreuil"></div>
-            <div class="cap"><h3>Faubourg 61 : construction de logements sociaux</h3><p>Chapes · Montreuil</p><span class="rl-more">Voir le projet</span></div>
-          </a>
           <article class="tile tile--compact reveal" data-expertise="planchers">
             <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1744033468/5604325/800/capture_d_ecran_2025-02-17_a_11-20-16.webp')" role="img" aria-label="Pandion Rise — Düsseldorf"></div>
             <div class="cap"><h3>Pandion Rise — 32 000 m² planchers techniques surélevés</h3><p>Planchers techniques · Düsseldorf</p><span class="rl-more">Voir le projet</span></div>
@@ -126,10 +102,6 @@
           <article class="tile tile--compact reveal" data-expertise="maconnerie">
             <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763393415/5604326/800/capture_d_ecran_2025-02-17_a_11-20-16.png')" role="img" aria-label="Centre Béréchit — Sarcelles"></div>
             <div class="cap"><h3>Centre Béréchit — Construction d'un centre socio-culturel</h3><p>Construction neuve · Sarcelles</p><span class="rl-more">Voir le projet</span></div>
-          </article>
-          <article class="tile tile--compact reveal" data-expertise="maconnerie">
-            <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763728672/6752362/800/capture_d_ecran_2025-02-17_a_11-20-16.png')" role="img" aria-label="Palais Royal — Sarcelles"></div>
-            <div class="cap"><h3>Palais Royal — Travaux réalisés pour la construction d'une salle de mariage</h3><p>Construction neuve · Sarcelles</p><span class="rl-more">Voir le projet</span></div>
           </article>
           <a class="tile tile--compact reveal" data-expertise="maconnerie" href="chevilly-la-rue.html">
             <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763728693/6741034/800/capture_d_ecran_2025-02-17_a_11-20-16.png')" role="img" aria-label="Logements collectifs — Chevilly-la-Rue"></div>
@@ -142,6 +114,34 @@
           <a class="tile tile--compact reveal" data-expertise="terrassement" href="cermad-paris-13.html">
             <div class="bg" style="background-image:url('media/cermad-pitie-salpetriere/card.webp')" role="img" aria-label="CERMAD Pitié-Salpêtrière — Paris 13e"></div>
             <div class="cap"><h3>CERMAD Pitié-Salpêtrière — Voirie et Réseaux Divers sur l'extension de l'hôpital (AP-HP)</h3><p>Extension · Paris 13e</p><span class="rl-more">Voir le projet</span></div>
+          </a>
+          <article class="tile tile--compact reveal" data-expertise="maconnerie">
+            <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763728672/6752362/800/capture_d_ecran_2025-02-17_a_11-20-16.png')" role="img" aria-label="Palais Royal — Sarcelles"></div>
+            <div class="cap"><h3>Palais Royal — Travaux réalisés pour la construction d'une salle de mariage</h3><p>Construction neuve · Sarcelles</p><span class="rl-more">Voir le projet</span></div>
+          </article>
+          <a class="tile tile--compact reveal" data-expertise="chapes" href="zac-porte-pouchet-paris.html">
+            <div class="bg" style="background-image:url('media/zac-porte-pouchet-paris/principale-800.webp')" role="img" aria-label="ZAC Porte Pouchet : immeuble de logements — Paris 17e"></div>
+            <div class="cap"><h3>ZAC Porte Pouchet : immeuble de logements</h3><p>Chapes · Paris 17e</p><span class="rl-more">Voir le projet</span></div>
+          </a>
+          <a class="tile tile--compact reveal" data-expertise="chapes" href="serenity-clamart.html">
+            <div class="bg" style="background-image:url('media/serenity-clamart/principale-800.webp')" role="img" aria-label="Serenity : construction de 52 logements — Clamart"></div>
+            <div class="cap"><h3>Serenity : construction de 52 logements</h3><p>Chapes · Clamart</p><span class="rl-more">Voir le projet</span></div>
+          </a>
+          <a class="tile tile--compact reveal" data-expertise="chapes" href="kremlin-bicetre-21-logements.html">
+            <div class="bg" style="background-image:url('media/kremlin-bicetre-21-logements/principale-800.webp')" role="img" aria-label="Le Kremlin-Bicêtre : construction de 21 logements — Le Kremlin-Bicêtre"></div>
+            <div class="cap"><h3>Le Kremlin-Bicêtre : construction de 21 logements</h3><p>Chapes · Le Kremlin-Bicêtre</p><span class="rl-more">Voir le projet</span></div>
+          </a>
+          <a class="tile tile--compact reveal" data-expertise="chapes" href="residence-seniors-lagny.html">
+            <div class="bg" style="background-image:url('media/residence-seniors-lagny/principale-800.webp')" role="img" aria-label="Résidence services seniors à Lagny-sur-Marne — Lagny-sur-Marne"></div>
+            <div class="cap"><h3>Résidence services seniors à Lagny-sur-Marne</h3><p>Chapes · Lagny-sur-Marne</p><span class="rl-more">Voir le projet</span></div>
+          </a>
+          <a class="tile tile--compact reveal" data-expertise="chapes" href="gabriel-peri-bezons.html">
+            <div class="bg" style="background-image:url('media/gabriel-peri-bezons/principale-800.webp')" role="img" aria-label="Avenue Gabriel Péri : construction de 79 logements — Bezons"></div>
+            <div class="cap"><h3>Avenue Gabriel Péri : construction de 79 logements</h3><p>Chapes · Bezons</p><span class="rl-more">Voir le projet</span></div>
+          </a>
+          <a class="tile tile--compact reveal" data-expertise="chapes" href="faubourg-61-montreuil.html">
+            <div class="bg" style="background-image:url('media/faubourg-61-montreuil/galerie-1-800.webp');background-position:center 75%" role="img" aria-label="Faubourg 61 : construction de logements sociaux — Montreuil"></div>
+            <div class="cap"><h3>Faubourg 61 : construction de logements sociaux</h3><p>Chapes · Montreuil</p><span class="rl-more">Voir le projet</span></div>
           </a>
           <a class="tile tile--compact reveal" data-expertise="maconnerie" href="arras-rehabilitation.html">
             <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1764606178/6832555/800/capture_d_ecran_2025-02-17_a_11-20-16.jpeg')" role="img" aria-label="Logements collectifs — Arras"></div>
@@ -159,21 +159,21 @@
             <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1768230334/7062172/800/capture_d_ecran_2025-02-17_a_11-20-16.webp')" role="img" aria-label="Logements sociaux — Saulx-les-Chartreux"></div>
             <div class="cap"><h3>Logements sociaux — 3F Groupe, Voirie et Réseaux Divers sur 75 logements collectifs</h3><p>Construction neuve · Saulx-les-Chartreux</p><span class="rl-more">Voir le projet</span></div>
           </article>
-          <article class="tile tile--compact reveal" data-expertise="terrassement">
-            <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1768230368/7062169/800/capture_d_ecran_2025-02-17_a_11-20-16.jpeg')" role="img" aria-label="Avenue Lecomte — Villiers-sur-Marne"></div>
-            <div class="cap"><h3>Avenue Lecomte — EMERIGE, Voirie et Réseaux Divers sur 21 logements collectifs</h3><p>Construction neuve · Villiers-sur-Marne</p><span class="rl-more">Voir le projet</span></div>
-          </article>
           <article class="tile tile--compact reveal" data-expertise="maconnerie">
             <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1768230390/7062168/800/capture_d_ecran_2025-02-17_a_11-20-16.jpeg')" role="img" aria-label="L'Ambassadeur — Savigny-sur-Orge"></div>
             <div class="cap"><h3>L'Ambassadeur — Bouygues Immobilier, Construction de 96 logements collectifs, gros œuvre</h3><p>Construction neuve · Savigny-sur-Orge</p><span class="rl-more">Voir le projet</span></div>
           </article>
-          <article class="tile tile--compact reveal" data-expertise="maconnerie">
-            <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763460469/5604344/800/capture_d_ecran_2025-02-17_a_11-20-16.png')" role="img" aria-label="AEFPC Béthel — Pierrefitte-sur-Seine"></div>
-            <div class="cap"><h3>AEFPC Béthel — Réhabilitation lourde et extension d'une église</h3><p>Réhabilitation · Pierrefitte-sur-Seine</p><span class="rl-more">Voir le projet</span></div>
+          <article class="tile tile--compact reveal" data-expertise="terrassement">
+            <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1768230368/7062169/800/capture_d_ecran_2025-02-17_a_11-20-16.jpeg')" role="img" aria-label="Avenue Lecomte — Villiers-sur-Marne"></div>
+            <div class="cap"><h3>Avenue Lecomte — EMERIGE, Voirie et Réseaux Divers sur 21 logements collectifs</h3><p>Construction neuve · Villiers-sur-Marne</p><span class="rl-more">Voir le projet</span></div>
           </article>
           <article class="tile tile--compact reveal" data-expertise="terrassement">
             <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1764606368/5604342/800/capture_d_ecran_2025-02-17_a_11-20-16.jpeg')" role="img" aria-label="La Belle Rachée — Domont"></div>
             <div class="cap"><h3>La Belle Rachée — Terrassement et assainissement complet de la réhabilitation d'un Hôtel</h3><p>Terrassement · Domont</p><span class="rl-more">Voir le projet</span></div>
+          </article>
+          <article class="tile tile--compact reveal" data-expertise="maconnerie">
+            <div class="bg" style="background-image:url('https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763460469/5604344/800/capture_d_ecran_2025-02-17_a_11-20-16.png')" role="img" aria-label="AEFPC Béthel — Pierrefitte-sur-Seine"></div>
+            <div class="cap"><h3>AEFPC Béthel — Réhabilitation lourde et extension d'une église</h3><p>Réhabilitation · Pierrefitte-sur-Seine</p><span class="rl-more">Voir le projet</span></div>
           </article>
         </div>
       </div>
