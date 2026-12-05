@@ -74,3 +74,4 @@ main > section.fp.fp-kpis-sec { position:relative; z-index:3; margin-top:-50px; 
 .fp-table--text td:last-child { white-space:normal; text-align:left; }
 .fp-table--wide.fp-table--text thead th:last-child { text-align:left; }
 .fp-table--wide.fp-table--text tbody th { width:34%; }
+.fp-photo-fig--narrow { max-width:min(1100px,var(--pw)); }
