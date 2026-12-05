@@ -462,3 +462,9 @@ a.tile .rl-more::after { content:' →'; color:#FF998A; }
 @media (max-width:900px) { .ct-grid--photo { grid-template-columns:minmax(0,1fr); } .ct-photo { min-height:0; height:220px; } }
 @media (max-width:480px) { .ct-top .ct-list { grid-template-columns:minmax(0,1fr); } }
 .ct-top .ct-lead { margin:20px auto 28px; font-family:var(--f-body); font-size:17px; line-height:1.75; color:#33414a; }
+/* Contact : image latérale réduite */
+.ct-grid--photo { grid-template-columns:minmax(0,7fr) minmax(0,13fr); align-items:start; }
+.ct-photo { height:520px; min-height:0; max-height:520px; }
+.ct-photo h2 { font-size:clamp(1.1rem,1.6vw,1.5rem); overflow-wrap:break-word; }
+@media (max-width:900px) { .ct-grid--photo { grid-template-columns:minmax(0,1fr); } .ct-photo { height:220px; max-height:none; } }
+@media (max-width:480px) { .ct-photo { height:180px; } .ct-photo h2 { font-size:1.2rem; } }
