@@ -328,10 +328,6 @@ img { max-width: 100%; height: auto; display: block; }
     var(--cta-tile-photo);
 }
 
-.cta-tile--devis {
-  --cta-tile-photo: url("https://files.sbcdnsb.com/images/fobeHVRJj0vtAY3IbVrsrg/content/1763393415/5604326/800/capture_d_ecran_2025-02-17_a_11-20-16.png");
-}
-
 .cta-tile--realisations {
   --cta-tile-photo: url("media/cta-card.png");
 }
