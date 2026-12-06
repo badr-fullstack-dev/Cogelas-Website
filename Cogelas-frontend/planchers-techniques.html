@@ -24,8 +24,11 @@
   <meta name="twitter:description" content="Cogelas installe des planchers techniques en sulfate de calcium — résistance au feu A1, robustesse à l'humidité, performance acoustique élevée.">
   <meta name="twitter:image" content="https://cogelas.fr/media/og-image.jpg">
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@700;800&family=Montserrat:wght@200;300;400;500;600;700;900&family=Jost:wght@300;400;500;600;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="refonte.css?v=26">
+  <script src="refonte.js?v=7"></script>
 </head>
 <body>
 
@@ -41,7 +44,7 @@
         <a href="realisations.html" class="nav-link">Réalisations</a>
         <a href="qui-sommes-nous.html" class="nav-link">Qui sommes-nous ?</a>
         <div class="nav-dropdown">
-          <button class="nav-link nav-dropdown-toggle nav-dropdown-active" aria-haspopup="true" aria-expanded="false">Expertises</button>
+          <button class="nav-link nav-dropdown-toggle" aria-haspopup="true" aria-expanded="false">Expertises</button>
           <div class="nav-dropdown-menu">
             <a href="planchers-techniques.html" aria-current="page">Planchers techniques surélevés</a>
             <a href="revetement-de-sol.html">Revêtement de sol</a>
@@ -73,102 +76,122 @@
 
   <main id="main-content">
 
-    <section class="page-hero" style="background-image: image-set(url('media/plancher-surelve/plancher-sureleve-1600.webp') type('image/webp'), url('media/plancher-surelve/plancher-sureleve.png'));">
-      <div class="page-hero-overlay"></div>
-      <div class="page-hero-content">
-        <p class="breadcrumb"><a href="index.html">Accueil</a> › <a href="planchers-techniques.html">Expertises</a> › Planchers techniques surélevés</p>
-        <h1>Planchers techniques surélevés</h1>
-        <p>Révolutionnez votre espace avec les planchers techniques en sulfate de calcium</p>
+    <section class="qs-hero" aria-labelledby="ex-h1">
+      <div class="wrap">
+        <nav aria-label="Fil d'Ariane"><p class="qs-crumb"><a href="index.html">Accueil</a> › <a href="planchers-techniques.html">Expertises</a> › <span aria-current="page">Planchers techniques surélevés</span></p></nav>
+        <h1 id="ex-h1">Planchers techniques surélevés</h1>
+        <p class="qs-accroche">Révolutionnez votre espace avec les planchers techniques en sulfate de calcium.</p>
       </div>
     </section>
 
-    <section class="content-section reveal">
-      <div class="content-section-img">
-        <picture>
-          <source type="image/webp" srcset="
-            media/plancher-surelve/plancher-sureleve-800.webp 800w,
-            media/plancher-surelve/plancher-sureleve-1200.webp 1200w,
-            media/plancher-surelve/plancher-sureleve-1600.webp 1600w" sizes="(max-width: 992px) 100vw, 50vw">
-          <img src="media/plancher-surelve/plancher-sureleve.png" alt="Plancher technique surélevé en sulfate de calcium installé par Cogelas" loading="lazy" decoding="async">
-        </picture>
-      </div>
-      <div class="content-section-text">
-        <h2>Une solution d'exception</h2>
-        <p>Repoussez les limites de l'architecture moderne avec nos planchers techniques en sulfate de calcium. Cette solution transforme les espaces de travail en alliant esthétique raffinée, fonctionnalité optimale et durabilité exceptionnelle.</p>
-        <p>Parfait pour les environnements exigeants, nos planchers techniques offrent une performance acoustique supérieure, une résistance maximale au feu et une modularité qui soutient l'évolution technologique des bâtiments.</p>
+    <section class="s qs" aria-labelledby="ex-t1">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>Notre expertise</span></p><h2 class="st-title" id="ex-t1">Une solution d'exception</h2></div>
+        <div class="qs-pair">
+          <div class="qs-text reveal">
+            <p>Repoussez les limites de l'architecture moderne avec nos planchers techniques en sulfate de calcium. Cette solution transforme les espaces de travail en alliant esthétique raffinée, fonctionnalité optimale et durabilité.</p>
+            <p>Parfaits pour les environnements exigeants, nos planchers techniques offrent une performance acoustique supérieure, une résistance maximale au feu et une modularité qui soutient l'évolution technologique des bâtiments.</p>
+            <p>Ils s'adressent aux bureaux ouverts, aux établissements de santé, aux data centers, aux espaces médicaux et aux bâtiments résidentiels exigeants.</p>
+          </div>
+          <figure class="qs-fig reveal">
+            <picture>
+              <source type="image/webp" srcset="media/plancher-surelve/plancher-sureleve-800.webp 800w, media/plancher-surelve/plancher-sureleve-1200.webp 1200w, media/plancher-surelve/plancher-sureleve-1600.webp 1600w" sizes="(max-width: 992px) 100vw, 50vw">
+              <img src="media/plancher-surelve/plancher-sureleve-1600.webp" alt="Plancher technique surélevé en sulfate de calcium" loading="lazy" decoding="async">
+            </picture>
+          </figure>
+        </div>
       </div>
     </section>
 
-    <div class="feature-cards">
-      <div class="feature-card reveal">
-        <p class="feature-card-number">01</p>
-        <h3>Excellente résistance au feu</h3>
-        <p>Nos dalles en sulfate de calcium bénéficient d'une classification A1 selon les normes européennes. Substance non combustible, elles ne favorisent pas la propagation du feu et contribuent à la sécurité des occupants comme à l'intégrité du bâtiment.</p>
+    <section class="s qs s--tint" aria-labelledby="ex-t2">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>Intervention</span></p><h2 class="st-title" id="ex-t2">Nos prestations</h2></div>
+        <ul class="ex-rows">
+          <li class="reveal"><h3>Résistance au feu</h3><p>Dalles en sulfate de calcium classées A1 selon les normes européennes : substance non combustible, qui ne favorise pas la propagation du feu.</p></li>
+          <li class="reveal"><h3>Robustesse face à l'humidité</h3><p>Pas de gonflement ni de déformation dans le temps, pour les data centers, les espaces médicaux et les bâtiments à forte contrainte technique.</p></li>
+          <li class="reveal"><h3>Performance acoustique</h3><p>Réduction jusqu'à 66 dB des bruits d'impact et 45 dB d'isolation aérienne, pour les bureaux ouverts, les établissements de santé et les bâtiments résidentiels exigeants.</p></li>
+          <li class="reveal"><h3>Modularité</h3><p>Une modularité qui soutient l'évolution technologique des bâtiments.</p></li>
+          <li class="reveal"><h3>Esthétique et durabilité</h3><p>Une esthétique raffinée, une fonctionnalité optimale et une durabilité dans le temps.</p></li>
+        </ul>
       </div>
-      <div class="feature-card reveal reveal-delay-2">
-        <p class="feature-card-number">02</p>
-        <h3>Robustesse face à l'humidité</h3>
-        <p>Le sulfate de calcium résiste naturellement aux environnements humides, sans gonflement ni déformation dans le temps. Une qualité particulièrement appréciée dans les data centers, les espaces médicaux et les bâtiments à forte contrainte technique.</p>
-      </div>
-      <div class="feature-card reveal reveal-delay-3">
-        <p class="feature-card-number">03</p>
-        <h3>Performance acoustique élevée</h3>
-        <p>Avec une réduction jusqu'à 66 dB des bruits d'impact et 45 dB d'isolation aérienne, nos planchers surélevés garantissent un confort acoustique optimal — idéal pour les bureaux ouverts, les établissements de santé et les bâtiments résidentiels exigeants.</p>
-      </div>
-    </div>
+    </section>
 
-    <div class="cta-banner">
-      <h2>J'ai un projet !</h2>
-      <p>Obtenez votre devis gratuit</p>
-      <a href="contact.html" class="cta-banner-btn">Nous contacter</a>
-    </div>
+    <section class="s s--refs" aria-labelledby="ex-t3">
+      <div class="wrap">
+        <div class="st reveal"><p class="st-label"><span>Références</span></p><h2 class="st-title" id="ex-t3">Nos réalisations</h2></div>
+      </div>
+      <div class="refs6">
+          <a class="tile tile--compact reveal" href="serenity-clamart.html" aria-label="Voir le projet : Serenity : construction de 52 logements">
+            <div class="bg" style="background-image:url('media/serenity-clamart/principale-800.webp')" role="img" aria-label="Photo du projet Serenity, construction de 52 logements à Clamart"></div>
+            <div class="cap"><h3>Serenity : construction de 52 logements</h3><p>Chapes · Clamart</p><span class="rl-more">Voir le projet</span></div>
+          </a>
+          <a class="tile tile--compact reveal" href="residence-seniors-lagny.html" aria-label="Voir le projet : Résidence services Seniors">
+            <div class="bg" style="background-image:url('media/residence-seniors-lagny/principale-800.webp')" role="img" aria-label="Photo de la résidence services Seniors à Lagny-sur-Marne"></div>
+            <div class="cap"><h3>Résidence services Seniors</h3><p>Chapes · Lagny-sur-Marne</p><span class="rl-more">Voir le projet</span></div>
+          </a>
+          <a class="tile tile--compact reveal" href="gabriel-peri-bezons.html" aria-label="Voir le projet : Avenue Gabriel Péri : construction de 79 logements">
+            <div class="bg" style="background-image:url('media/gabriel-peri-bezons/principale-800.webp')" role="img" aria-label="Photo du projet avenue Gabriel Péri, construction de 79 logements à Bezons"></div>
+            <div class="cap"><h3>Avenue Gabriel Péri : construction de 79 logements</h3><p>Chapes · Bezons</p><span class="rl-more">Voir le projet</span></div>
+          </a>
+          <a class="tile tile--compact reveal" href="zac-porte-pouchet-paris.html" aria-label="Voir le projet : ZAC Porte Pouchet : immeuble de logements">
+            <div class="bg" style="background-image:url('media/zac-porte-pouchet-paris/principale-800.webp')" role="img" aria-label="Photo de l&#x27;immeuble de logements de la ZAC Porte Pouchet, Paris 17e"></div>
+            <div class="cap"><h3>ZAC Porte Pouchet : immeuble de logements</h3><p>Chapes · Paris 17e</p><span class="rl-more">Voir le projet</span></div>
+          </a>
+      </div>
+      <p class="ex-more reveal"><a class="btn-out" href="realisations.html">Voir toutes nos réalisations<svg class="btn-arrow" width="22" height="16" viewBox="0 0 22 16" fill="none" stroke="#D9000D" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M1 8h19M14 2l6 6-6 6"/></svg></a></p>
+    </section>
+
+    <section class="s s--grey cta" id="cta" aria-labelledby="cta-title">
+      <div class="wrap cta-grid">
+        <h2 class="cta-title" id="cta-title">Vous avez un projet comparable&nbsp;?</h2>
+        <div class="cta-right">
+          <p class="cta-sub">Obtenez votre estimation gratuite</p>
+          <div class="cta-btns"><a class="btn" href="contact.html">Nous contacter</a></div>
+        </div>
+      </div>
+    </section>
 
   </main>
 
-  <footer class="footer" id="contact">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <a href="index.html" class="logo">
-          <img src="media/logo.png" alt="Cogelas">
-        </a>
+  <footer class="ft" id="contact">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a href="index.html" class="ft-logo"><img src="media/logo.png" alt="Cogelas"></a>
         <p>Pour vous, nous aménageons le meilleur.</p>
-        <a class="rge-badge" href="https://www.qualibat.com/" target="_blank" rel="noopener noreferrer" aria-label="Certifié RGE Qualibat (nouvel onglet)">
-          <img src="media/RGE.webp" alt="Certifié RGE Qualibat — label de fiabilité" width="96" height="96" loading="lazy" decoding="async">
-        </a>
+        <a class="rge" href="https://www.qualibat.com/" target="_blank" rel="noopener noreferrer" aria-label="Certifié RGE Qualibat (nouvel onglet)"><img src="media/RGE.webp" alt="Certifié RGE Qualibat — label de fiabilité" width="96" height="96" loading="lazy"></a>
       </div>
       <div>
-        <div class="footer-social">
-          <span>Nous suivre</span>
-          <a href="https://www.linkedin.com/company/lagny-construction/" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn (nouvel onglet)">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9000D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-        </div>
-        <div class="footer-details">
-          <div>
-            <p class="detail-label">Adresse</p>
-            <p class="detail-value">17 rue Parmentier,<br>95190 Goussainville</p>
-          </div>
-          <div>
-            <p class="detail-label">Email</p>
-            <p class="detail-value"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
-          </div>
-          <div>
-            <p class="detail-label">Téléphone</p>
-            <p class="detail-value"><a href="tel:+33170928129">01 70 92 81 29</a></p>
-          </div>
-        </div>
-        <div class="footer-links">
-          <a href="mentions-legales.html">Mentions légales</a>
-          <a href="politique-de-confidentialite.html">Politique de confidentialité</a>
-        </div>
+        <p class="ft-h">Coordonnées</p>
+        <p class="ft-l">Email</p><p class="ft-v"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
+        <p class="ft-l">Téléphone</p><p class="ft-v"><a href="tel:+33170928129">01 70 92 81 29</a></p>
+      </div>
+      <div>
+        <p class="ft-h">Plan du site</p>
+        <ul class="ft-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+          <li><a href="planchers-techniques.html">Planchers techniques surélevés</a></li>
+          <li><a href="revetement-de-sol.html">Revêtement de sol</a></li>
+          <li><a href="terrassement.html">Terrassement et Assainissement</a></li>
+          <li><a href="maconnerie.html">Maçonnerie / Gros Œuvre</a></li>
+          <li><a href="isolation-thermique.html">Isolation thermique par l'extérieur</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="ft-h">Informations</p>
+        <ul class="ft-list">
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="politique-de-confidentialite.html">Politique de confidentialité</a></li>
+        </ul>
+        <p class="ft-h ft-h--2">Nous suivre</p>
+        <a class="ft-in" href="https://www.linkedin.com/company/cogelas" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Cogelas"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 Cogelas. Tous droits réservés.</p>
-    </div>
+    <p class="ft-bottom">© 2026 Cogelas. Tous droits réservés. <span class="ft-sep" aria-hidden="true">|</span> <span class="ft-dg">Directeur général Yekta Özbek</span></p>
   </footer>
 
   <script src="script.js"></script>
-
 </body>
 </html>
