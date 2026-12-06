@@ -24,9 +24,11 @@
   <meta name="twitter:description" content="Mentions légales du site www.cogelas.fr — informations éditeur, hébergement, propriété intellectuelle, cookies et RGPD.">
   <meta name="twitter:image" content="https://cogelas.fr/media/og-image.jpg">
   <link rel="preconnect" href="https://fonts.gstatic.com/" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@200;300;400;500;600;700;900&display=swap" rel="stylesheet">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@700;800&family=Montserrat:wght@200;300;400;500;600;700;900&family=Jost:wght@300;400;500;600;700&family=Open+Sans:wght@400;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-<style>.ft-sep{opacity:.5;margin:0 .6em}.ft-dg{white-space:nowrap}@media(max-width:600px){.ft-sep{display:none}.ft-dg{display:block;margin-top:6px}}</style>
+  <link rel="stylesheet" href="refonte.css?v=27">
+  <script src="refonte.js?v=7"></script>
 </head>
 <body>
 
@@ -74,16 +76,16 @@
 
   <main id="main-content">
 
-    <section class="page-hero page-hero--compact">
-      <div class="page-hero-overlay"></div>
-      <div class="page-hero-content">
-        <p class="breadcrumb"><a href="index.html">Accueil</a> › Mentions légales</p>
-        <h1>Mentions légales</h1>
+    <section class="qs-hero" aria-labelledby="lg-h1">
+      <div class="wrap">
+        <nav aria-label="Fil d'Ariane"><p class="qs-crumb"><a href="index.html">Accueil</a> › <span aria-current="page">Mentions légales</span></p></nav>
+        <h1 id="lg-h1">Mentions légales</h1>
       </div>
     </section>
 
-    <section class="legal-content">
-      <div class="legal-container">
+    <section class="s qs">
+      <div class="wrap">
+        <div class="lg-text">
 
         <p>Conformément aux dispositions des articles 6-III et 19 de la Loi n° 2004-575 du 21 juin 2004 pour la Confiance dans l'économie numérique, dite L.C.E.N., nous portons à la connaissance des utilisateurs et visiteurs du site www.cogelas.fr les informations suivantes :</p>
 
@@ -171,52 +173,51 @@
 
         <h3>À propos des mentions légales</h3>
         <p>Les mentions légales définies sur cette page s'appliquent à l'ensemble du présent site internet et sont susceptibles d'évoluer sans préavis. L'Utilisateur du site est donc invité à les consulter régulièrement afin d'en prendre connaissance.</p>
-
+        </div>
       </div>
     </section>
 
   </main>
 
-  <footer class="footer" id="footer">
-    <div class="footer-inner">
-      <div class="footer-brand">
-        <a href="index.html" class="logo">
-          <img src="media/logo.png" alt="Cogelas">
-        </a>
+  <footer class="ft" id="contact">
+    <div class="ft-grid">
+      <div class="ft-brand">
+        <a href="index.html" class="ft-logo"><img src="media/logo.png" alt="Cogelas"></a>
         <p>Pour vous, nous aménageons le meilleur.</p>
-        <a class="rge-badge" href="https://www.qualibat.com/" target="_blank" rel="noopener noreferrer" aria-label="Certifié RGE Qualibat (nouvel onglet)">
-          <img src="media/RGE.webp" alt="Certifié RGE Qualibat — label de fiabilité" width="96" height="96" loading="lazy" decoding="async">
-        </a>
+        <a class="rge" href="https://www.qualibat.com/" target="_blank" rel="noopener noreferrer" aria-label="Certifié RGE Qualibat (nouvel onglet)"><img src="media/RGE.webp" alt="Certifié RGE Qualibat — label de fiabilité" width="96" height="96" loading="lazy"></a>
       </div>
       <div>
-        <div class="footer-social">
-          <span>Nous suivre</span>
-          <a href="https://www.linkedin.com/company/cogelas" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Cogelas">
-            <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#D9000D" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg>
-          </a>
-        </div>
-        <div class="footer-details">
-          <div>
-            <p class="detail-label">Email</p>
-            <p class="detail-value"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
-          </div>
-          <div>
-            <p class="detail-label">Téléphone</p>
-            <p class="detail-value"><a href="tel:+33170928129">01 70 92 81 29</a></p>
-          </div>
-        </div>
-        <div class="footer-links">
-          <a href="mentions-legales.html" aria-current="page">Mentions légales</a>
-          <a href="politique-de-confidentialite.html">Politique de confidentialité</a>
-        </div>
+        <p class="ft-h">Coordonnées</p>
+        <p class="ft-l">Email</p><p class="ft-v"><a href="mailto:info@cogelas.fr">info@cogelas.fr</a></p>
+        <p class="ft-l">Téléphone</p><p class="ft-v"><a href="tel:+33170928129">01 70 92 81 29</a></p>
+      </div>
+      <div>
+        <p class="ft-h">Plan du site</p>
+        <ul class="ft-list">
+          <li><a href="index.html">Accueil</a></li>
+          <li><a href="realisations.html">Réalisations</a></li>
+          <li><a href="qui-sommes-nous.html">Qui sommes-nous ?</a></li>
+          <li><a href="planchers-techniques.html">Planchers techniques surélevés</a></li>
+          <li><a href="revetement-de-sol.html">Revêtement de sol</a></li>
+          <li><a href="terrassement.html">Terrassement et Assainissement</a></li>
+          <li><a href="maconnerie.html">Maçonnerie / Gros Œuvre</a></li>
+          <li><a href="isolation-thermique.html">Isolation thermique par l'extérieur</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+      <div>
+        <p class="ft-h">Informations</p>
+        <ul class="ft-list">
+          <li><a href="mentions-legales.html">Mentions légales</a></li>
+          <li><a href="politique-de-confidentialite.html">Politique de confidentialité</a></li>
+        </ul>
+        <p class="ft-h ft-h--2">Nous suivre</p>
+        <a class="ft-in" href="https://www.linkedin.com/company/cogelas" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn Cogelas"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"/><rect x="2" y="9" width="4" height="12"/><circle cx="4" cy="4" r="2"/></svg></a>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>&copy; 2026 Cogelas. Tous droits réservés. <span class="ft-sep" aria-hidden="true">|</span> <span class="ft-dg">Directeur général Yekta Özbek</span></p>
-    </div>
+    <p class="ft-bottom">© 2026 Cogelas. Tous droits réservés. <span class="ft-sep" aria-hidden="true">|</span> <span class="ft-dg">Directeur général Yekta Özbek</span></p>
   </footer>
 
   <script src="script.js"></script>
-
 </body>
 </html>

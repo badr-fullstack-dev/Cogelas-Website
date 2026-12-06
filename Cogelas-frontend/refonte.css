@@ -476,3 +476,14 @@ a.tile .rl-more::after { content:' →'; color:#FF998A; }
 /* Images des tuiles d'accueil : fichiers locaux allégés (remplacent les variables définies dans style.css) */
 .cta-tile--devis { --cta-tile-photo:url("media/projets/centre-berechit-sarcelles.webp"); }
 .cta-tile--realisations { --cta-tile-photo:url("media/cta-card.webp"); }
+
+/* ===== Pages légales : texte juridique lisible (le contenu n'est pas modifié) ===== */
+.lg-text { max-width:760px; margin:0 auto; font-family:var(--f-body); font-size:16.5px; line-height:1.75; color:#33414a; }
+.lg-text > p, .lg-text li { margin:0 0 14px; }
+.lg-text h2 { margin:48px 0 16px; font-family:var(--f-title); font-weight:500; font-size:clamp(1.45rem,2.4vw,1.9rem); line-height:1.25; color:var(--primary); }
+.lg-text h2:first-child, .lg-text > p:first-child + h2 { margin-top:36px; }
+.lg-text h3 { margin:30px 0 12px; font-family:var(--f-title); font-weight:500; font-size:1.2rem; line-height:1.3; color:var(--primary); }
+.lg-text strong { color:var(--primary); font-weight:700; }
+.lg-text ul, .lg-text ol { margin:0 0 18px; padding-left:1.4em; }
+.lg-text a { color:var(--primary); text-decoration:underline; text-decoration-color:rgba(217,0,13,.6); text-underline-offset:3px; }
+.lg-text a:hover, .lg-text a:focus-visible { color:#D9000D; }
