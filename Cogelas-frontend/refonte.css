@@ -472,3 +472,7 @@ a.tile .rl-more::after { content:' →'; color:#FF998A; }
 .ft-sep { opacity:.5; margin:0 .6em; }
 .ft-dg { white-space:nowrap; }
 @media (max-width:600px) { .ft-sep { display:none; } .ft-dg { display:block; margin-top:6px; } }
+
+/* Images des tuiles d'accueil : fichiers locaux allégés (remplacent les variables définies dans style.css) */
+.cta-tile--devis { --cta-tile-photo:url("media/projets/centre-berechit-sarcelles.webp"); }
+.cta-tile--realisations { --cta-tile-photo:url("media/cta-card.webp"); }
